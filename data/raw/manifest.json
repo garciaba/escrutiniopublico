@@ -72,10 +72,10 @@
   "sha256": "766808f1dcd01f490e17ecda133573d4731765055add3bed1c3a063f4cc2d35a"
  },
  "iniciativas/ProposicionesDeLey": {
-  "url": "https://www.congreso.es/webpublica/opendata/iniciativas/ProposicionesDeLey__20261127050127.json",
-  "descargado": "2026-11-27",
-  "bytes": 768293,
-  "sha256": "889ea571b3cf3faea909689a881ded9b4ec85930a074eea03a24ca45d84c1c59"
+  "url": "https://www.congreso.es/webpublica/opendata/iniciativas/ProposicionesDeLey__20261128050122.json",
+  "descargado": "2026-11-28",
+  "bytes": 769543,
+  "sha256": "c49e502efbf30d96197931239db198578911867a0605d4da956774b11013b774"
  },
  "iniciativas/PropuestasDeReforma": {
   "url": "https://www.congreso.es/webpublica/opendata/iniciativas/PropuestasDeReforma__20261123050037.json",
@@ -84,16 +84,16 @@
   "sha256": "473aa4c43280b5352186b2d3da6500b667633b840b69dab4864ff8d353fd599e"
  },
  "iniciativas/ProyectosDeLey": {
-  "url": "https://www.congreso.es/webpublica/opendata/iniciativas/ProyectosDeLey__20261127050024.json",
-  "descargado": "2026-11-27",
-  "bytes": 379651,
-  "sha256": "fa98c6a70d48042591e664eb5e70e44a8788cc23dfb7a4b468d9e37695b01175"
+  "url": "https://www.congreso.es/webpublica/opendata/iniciativas/ProyectosDeLey__20261128050020.json",
+  "descargado": "2026-11-28",
+  "bytes": 380068,
+  "sha256": "b1f700e5808ecca5fd5ce50f10bda12ee6b775783a1df2db794632f58f1f5e01"
  },
  "intervenciones/IntervencionesCronologicamente": {
-  "url": "https://www.congreso.es/webpublica/opendata/intervenciones/IntervencionesCronologicamente__20261127050118.json",
-  "descargado": "2026-11-27",
-  "bytes": 56945429,
-  "sha256": "e3ead1461c98b9e05bf653ebe59ebbeb392343a7d08efc2788b905cfe92b19ed"
+  "url": "https://www.congreso.es/webpublica/opendata/intervenciones/IntervencionesCronologicamente__20261128050109.json",
+  "descargado": "2026-11-28",
+  "bytes": 56945912,
+  "sha256": "6cfdbc6759d0ccddab15ab848d709e15fbdae950aa60afe575607cb575009ab3"
  },
  "organos/composicion": {
   "url": "https://www.congreso.es/es/opendata/organos",

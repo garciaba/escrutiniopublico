@@ -1,7 +1,7 @@
 {
- "ejecutado": "2026-11-27T15:56:31.587Z",
+ "ejecutado": "2026-11-28T14:52:05.598Z",
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-11-27",
+ "fecha_calculo": "2026-11-28",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -9,7 +9,7 @@
   "fin": "2026-10-06",
   "finalizada": true
  },
- "commit": "2eae220ab367e5c9a7e68922d2cead0a7570339b",
+ "commit": "cecdd6b515b82233dd257c9d39090fc57ddee9f8",
  "periodos": [
   {
    "id": "legislatura",
@@ -37,7 +37,7 @@
    "nombre": "Último año",
    "estado": "disponible",
    "motivo": null,
-   "desde": "2025-11-28",
+   "desde": "2025-11-29",
    "hasta": "2026-10-06",
    "dias_minimos": 90,
    "poblacion_referencia": 347,
@@ -58,7 +58,7 @@
    "nombre": "Último trimestre",
    "estado": "no_disponible",
    "motivo": "periodo_demasiado_corto",
-   "desde": "2026-08-29",
+   "desde": "2026-08-30",
    "hasta": "2026-10-06",
    "dias_minimos": 46,
    "poblacion_referencia": 0,
@@ -155,9 +155,9 @@
   },
   {
    "id": "iniciativas/ProposicionesDeLey",
-   "url": "https://www.congreso.es/webpublica/opendata/iniciativas/ProposicionesDeLey__20261127050127.json",
-   "descargado": "2026-11-27",
-   "fecha_fichero": "2026-11-27"
+   "url": "https://www.congreso.es/webpublica/opendata/iniciativas/ProposicionesDeLey__20261128050122.json",
+   "descargado": "2026-11-28",
+   "fecha_fichero": "2026-11-28"
   },
   {
    "id": "iniciativas/PropuestasDeReforma",
@@ -167,15 +167,15 @@
   },
   {
    "id": "iniciativas/ProyectosDeLey",
-   "url": "https://www.congreso.es/webpublica/opendata/iniciativas/ProyectosDeLey__20261127050024.json",
-   "descargado": "2026-11-27",
-   "fecha_fichero": "2026-11-27"
+   "url": "https://www.congreso.es/webpublica/opendata/iniciativas/ProyectosDeLey__20261128050020.json",
+   "descargado": "2026-11-28",
+   "fecha_fichero": "2026-11-28"
   },
   {
    "id": "intervenciones/IntervencionesCronologicamente",
-   "url": "https://www.congreso.es/webpublica/opendata/intervenciones/IntervencionesCronologicamente__20261127050118.json",
-   "descargado": "2026-11-27",
-   "fecha_fichero": "2026-11-27"
+   "url": "https://www.congreso.es/webpublica/opendata/intervenciones/IntervencionesCronologicamente__20261128050109.json",
+   "descargado": "2026-11-28",
+   "fecha_fichero": "2026-11-28"
   },
   {
    "id": "organos/composicion",
@@ -186,9 +186,9 @@
  ],
  "fechas_dato": {
   "votaciones": "2026-09-30",
-  "intervenciones": "2026-11-27",
+  "intervenciones": "2026-11-28",
   "iniciativas": "2026-11-23",
-  "leyes": "2026-11-27"
+  "leyes": "2026-11-28"
  },
  "registros": {
   "diputados": 412,

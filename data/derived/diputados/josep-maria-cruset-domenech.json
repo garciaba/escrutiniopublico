@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-11-27",
+ "fecha_calculo": "2026-11-28",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -227,7 +227,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-27"
+      "fecha_dato": "2026-11-28"
      }
     },
     {
@@ -244,7 +244,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-27"
+      "fecha_dato": "2026-11-28"
      }
     },
     {
@@ -336,7 +336,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Iniciativas legislativas",
       "url": "https://www.congreso.es/es/opendata/iniciativas",
-      "fecha_dato": "2026-11-27"
+      "fecha_dato": "2026-11-28"
      }
     },
     {
@@ -362,11 +362,11 @@
    "estado": "disponible",
    "situacion": "ranking",
    "etapa_gobierno_excluida": false,
-   "desde": "2025-11-28",
+   "desde": "2025-11-29",
    "hasta": "2026-10-06",
-   "dias_activo": 313,
+   "dias_activo": 312,
    "dias_gobierno": 0,
-   "dias_evaluados": 313,
+   "dias_evaluados": 312,
    "grupo": "GJxCAT",
    "roles": [],
    "indice": 44.5,
@@ -384,7 +384,7 @@
     },
     {
      "id": "iniciativa",
-     "puntuacion": 71
+     "puntuacion": 71.1
     },
     {
      "id": "resultados",
@@ -417,9 +417,9 @@
      "id": "intervenciones_pleno",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 9.9042,
+     "valor": 9.9359,
      "numerador": 31,
-     "denominador": 313,
+     "denominador": 312,
      "percentil": 96.8,
      "percentil_grupo": 92.9,
      "n_grupo": 7,
@@ -427,16 +427,16 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-27"
+      "fecha_dato": "2026-11-28"
      }
     },
     {
      "id": "intervenciones_comision",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 0.9585,
+     "valor": 0.9615,
      "numerador": 3,
-     "denominador": 313,
+     "denominador": 312,
      "percentil": 20.2,
      "percentil_grupo": 21.4,
      "n_grupo": 7,
@@ -444,17 +444,17 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-27"
+      "fecha_dato": "2026-11-28"
      }
     },
     {
      "id": "preguntas_escritas",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 9.9042,
+     "valor": 9.9359,
      "numerador": 31,
-     "denominador": 313,
-     "percentil": 65.4,
+     "denominador": 312,
+     "percentil": 65.7,
      "percentil_grupo": 35.7,
      "n_grupo": 7,
      "comparacion": "camara",
@@ -472,9 +472,9 @@
      "id": "preguntas_orales",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 1.5974,
+     "valor": 1.6026,
      "numerador": 5,
-     "denominador": 313,
+     "denominador": 312,
      "percentil": 83.9,
      "percentil_grupo": 92.9,
      "n_grupo": 7,
@@ -493,9 +493,9 @@
      "id": "solicitudes_informe",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 0.3195,
+     "valor": 0.3205,
      "numerador": 1,
-     "denominador": 313,
+     "denominador": 312,
      "percentil": 63.7,
      "percentil_grupo": 42.9,
      "n_grupo": 7,
@@ -526,9 +526,9 @@
      "id": "leyes_ponente",
      "dimension": "resultados",
      "estado": "observado",
-     "valor": 0.3195,
+     "valor": 0.3205,
      "numerador": 1,
-     "denominador": 313,
+     "denominador": 312,
      "percentil": 83.6,
      "percentil_grupo": 42.9,
      "n_grupo": 7,
@@ -536,7 +536,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Iniciativas legislativas",
       "url": "https://www.congreso.es/es/opendata/iniciativas",
-      "fecha_dato": "2026-11-27"
+      "fecha_dato": "2026-11-28"
      }
     },
     {

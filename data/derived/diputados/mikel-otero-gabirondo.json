@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-11-27",
+ "fecha_calculo": "2026-11-28",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -251,7 +251,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-27"
+      "fecha_dato": "2026-11-28"
      }
     },
     {
@@ -268,7 +268,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-27"
+      "fecha_dato": "2026-11-28"
      }
     },
     {
@@ -360,7 +360,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Iniciativas legislativas",
       "url": "https://www.congreso.es/es/opendata/iniciativas",
-      "fecha_dato": "2026-11-27"
+      "fecha_dato": "2026-11-28"
      }
     },
     {
@@ -386,16 +386,16 @@
    "estado": "disponible",
    "situacion": "ranking",
    "etapa_gobierno_excluida": false,
-   "desde": "2025-11-28",
+   "desde": "2025-11-29",
    "hasta": "2026-10-06",
-   "dias_activo": 313,
+   "dias_activo": 312,
    "dias_gobierno": 0,
-   "dias_evaluados": 313,
+   "dias_evaluados": 312,
    "grupo": "GEH Bildu",
    "roles": [],
-   "indice": 55.8,
+   "indice": 55.9,
    "cobertura": 0.8,
-   "posicion": 113,
+   "posicion": 110,
    "total_ranking": 347,
    "dimensiones": [
     {
@@ -408,7 +408,7 @@
     },
     {
      "id": "iniciativa",
-     "puntuacion": 69.6
+     "puntuacion": 69.7
     },
     {
      "id": "resultados",
@@ -441,9 +441,9 @@
      "id": "intervenciones_pleno",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 6.7093,
+     "valor": 6.7308,
      "numerador": 21,
-     "denominador": 313,
+     "denominador": 312,
      "percentil": 92.9,
      "percentil_grupo": 75,
      "n_grupo": 6,
@@ -451,16 +451,16 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-27"
+      "fecha_dato": "2026-11-28"
      }
     },
     {
      "id": "intervenciones_comision",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 9.9042,
+     "valor": 9.9359,
      "numerador": 31,
-     "denominador": 313,
+     "denominador": 312,
      "percentil": 90.1,
      "percentil_grupo": 75,
      "n_grupo": 6,
@@ -468,16 +468,16 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-27"
+      "fecha_dato": "2026-11-28"
      }
     },
     {
      "id": "preguntas_escritas",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 3.1949,
+     "valor": 3.2051,
      "numerador": 10,
-     "denominador": 313,
+     "denominador": 312,
      "percentil": 46.1,
      "percentil_grupo": 75,
      "n_grupo": 6,
@@ -496,10 +496,10 @@
      "id": "preguntas_orales",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 0.9585,
+     "valor": 0.9615,
      "numerador": 3,
-     "denominador": 313,
-     "percentil": 77.1,
+     "denominador": 312,
+     "percentil": 77.4,
      "percentil_grupo": 41.7,
      "n_grupo": 6,
      "comparacion": "camara",
@@ -517,9 +517,9 @@
      "id": "solicitudes_informe",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 1.278,
+     "valor": 1.2821,
      "numerador": 4,
-     "denominador": 313,
+     "denominador": 312,
      "percentil": 85.6,
      "percentil_grupo": 75,
      "n_grupo": 6,
@@ -550,9 +550,9 @@
      "id": "leyes_ponente",
      "dimension": "resultados",
      "estado": "observado",
-     "valor": 0.3195,
+     "valor": 0.3205,
      "numerador": 1,
-     "denominador": 313,
+     "denominador": 312,
      "percentil": 83.6,
      "percentil_grupo": 41.7,
      "n_grupo": 6,
@@ -560,7 +560,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Iniciativas legislativas",
       "url": "https://www.congreso.es/es/opendata/iniciativas",
-      "fecha_dato": "2026-11-27"
+      "fecha_dato": "2026-11-28"
      }
     },
     {
