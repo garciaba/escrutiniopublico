@@ -84,16 +84,16 @@
   "sha256": "473aa4c43280b5352186b2d3da6500b667633b840b69dab4864ff8d353fd599e"
  },
  "iniciativas/ProyectosDeLey": {
-  "url": "https://www.congreso.es/webpublica/opendata/iniciativas/ProyectosDeLey__20261128050020.json",
-  "descargado": "2026-11-28",
-  "bytes": 380068,
-  "sha256": "b1f700e5808ecca5fd5ce50f10bda12ee6b775783a1df2db794632f58f1f5e01"
+  "url": "https://www.congreso.es/webpublica/opendata/iniciativas/ProyectosDeLey__20261129050021.json",
+  "descargado": "2026-11-29",
+  "bytes": 380130,
+  "sha256": "543a1f44b2ed1b65b76d1a9a227b1224e6d55fa8933c76532c56fbfb19b9cfba"
  },
  "intervenciones/IntervencionesCronologicamente": {
-  "url": "https://www.congreso.es/webpublica/opendata/intervenciones/IntervencionesCronologicamente__20261128050109.json",
-  "descargado": "2026-11-28",
-  "bytes": 56945912,
-  "sha256": "6cfdbc6759d0ccddab15ab848d709e15fbdae950aa60afe575607cb575009ab3"
+  "url": "https://www.congreso.es/webpublica/opendata/intervenciones/IntervencionesCronologicamente__20261129050102.json",
+  "descargado": "2026-11-29",
+  "bytes": 56946048,
+  "sha256": "39d4ec5845dbe328addb77f0a7b778a5066a435eb445523518bcbecb5a5d1d7b"
  },
  "organos/composicion": {
   "url": "https://www.congreso.es/es/opendata/organos",

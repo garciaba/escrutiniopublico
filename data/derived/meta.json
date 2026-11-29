@@ -1,7 +1,7 @@
 {
- "ejecutado": "2026-11-28T14:52:05.598Z",
+ "ejecutado": "2026-11-29T14:56:43.376Z",
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-11-28",
+ "fecha_calculo": "2026-11-29",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -9,7 +9,7 @@
   "fin": "2026-10-06",
   "finalizada": true
  },
- "commit": "cecdd6b515b82233dd257c9d39090fc57ddee9f8",
+ "commit": "677854c620c5b9c5104de0ea1f57807b9fe6a83b",
  "periodos": [
   {
    "id": "legislatura",
@@ -37,7 +37,7 @@
    "nombre": "Último año",
    "estado": "disponible",
    "motivo": null,
-   "desde": "2025-11-29",
+   "desde": "2025-11-30",
    "hasta": "2026-10-06",
    "dias_minimos": 90,
    "poblacion_referencia": 347,
@@ -58,7 +58,7 @@
    "nombre": "Último trimestre",
    "estado": "no_disponible",
    "motivo": "periodo_demasiado_corto",
-   "desde": "2026-08-30",
+   "desde": "2026-08-31",
    "hasta": "2026-10-06",
    "dias_minimos": 46,
    "poblacion_referencia": 0,
@@ -167,15 +167,15 @@
   },
   {
    "id": "iniciativas/ProyectosDeLey",
-   "url": "https://www.congreso.es/webpublica/opendata/iniciativas/ProyectosDeLey__20261128050020.json",
-   "descargado": "2026-11-28",
-   "fecha_fichero": "2026-11-28"
+   "url": "https://www.congreso.es/webpublica/opendata/iniciativas/ProyectosDeLey__20261129050021.json",
+   "descargado": "2026-11-29",
+   "fecha_fichero": "2026-11-29"
   },
   {
    "id": "intervenciones/IntervencionesCronologicamente",
-   "url": "https://www.congreso.es/webpublica/opendata/intervenciones/IntervencionesCronologicamente__20261128050109.json",
-   "descargado": "2026-11-28",
-   "fecha_fichero": "2026-11-28"
+   "url": "https://www.congreso.es/webpublica/opendata/intervenciones/IntervencionesCronologicamente__20261129050102.json",
+   "descargado": "2026-11-29",
+   "fecha_fichero": "2026-11-29"
   },
   {
    "id": "organos/composicion",
@@ -186,9 +186,9 @@
  ],
  "fechas_dato": {
   "votaciones": "2026-09-30",
-  "intervenciones": "2026-11-28",
+  "intervenciones": "2026-11-29",
   "iniciativas": "2026-11-23",
-  "leyes": "2026-11-28"
+  "leyes": "2026-11-29"
  },
  "registros": {
   "diputados": 412,

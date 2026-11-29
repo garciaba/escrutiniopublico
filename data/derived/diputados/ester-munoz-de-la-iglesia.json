@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-11-28",
+ "fecha_calculo": "2026-11-29",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -157,7 +157,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-28"
+      "fecha_dato": "2026-11-29"
      }
     },
     {
@@ -174,7 +174,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-28"
+      "fecha_dato": "2026-11-29"
      }
     },
     {
@@ -266,7 +266,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Iniciativas legislativas",
       "url": "https://www.congreso.es/es/opendata/iniciativas",
-      "fecha_dato": "2026-11-28"
+      "fecha_dato": "2026-11-29"
      }
     },
     {
@@ -292,11 +292,11 @@
    "estado": "disponible",
    "situacion": "ranking",
    "etapa_gobierno_excluida": false,
-   "desde": "2025-11-29",
+   "desde": "2025-11-30",
    "hasta": "2026-10-06",
-   "dias_activo": 312,
+   "dias_activo": 311,
    "dias_gobierno": 0,
-   "dias_evaluados": 312,
+   "dias_evaluados": 311,
    "grupo": "GP",
    "roles": [
     "portavoz"
@@ -349,9 +349,9 @@
      "id": "intervenciones_pleno",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 2.5641,
+     "valor": 2.5723,
      "numerador": 8,
-     "denominador": 312,
+     "denominador": 311,
      "percentil": 81,
      "percentil_grupo": 97.8,
      "n_grupo": 138,
@@ -359,16 +359,16 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-28"
+      "fecha_dato": "2026-11-29"
      }
     },
     {
      "id": "intervenciones_comision",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 0.9615,
+     "valor": 0.9646,
      "numerador": 3,
-     "denominador": 312,
+     "denominador": 311,
      "percentil": 20.2,
      "percentil_grupo": 25,
      "n_grupo": 138,
@@ -376,16 +376,16 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-28"
+      "fecha_dato": "2026-11-29"
      }
     },
     {
      "id": "preguntas_escritas",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 33.1242,
+     "valor": 33.2307,
      "numerador": 103.3474,
-     "denominador": 312,
+     "denominador": 311,
      "percentil": 92.7,
      "percentil_grupo": 89.5,
      "n_grupo": 138,
@@ -404,9 +404,9 @@
      "id": "preguntas_orales",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 5.7692,
+     "valor": 5.7878,
      "numerador": 18,
-     "denominador": 312,
+     "denominador": 311,
      "percentil": 98.8,
      "percentil_grupo": 98.6,
      "n_grupo": 138,
@@ -425,9 +425,9 @@
      "id": "solicitudes_informe",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 1.4011,
+     "valor": 1.4056,
      "numerador": 4.3714,
-     "denominador": 312,
+     "denominador": 311,
      "percentil": 87.8,
      "percentil_grupo": 91.7,
      "n_grupo": 138,
@@ -460,7 +460,7 @@
      "estado": "observado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 312,
+     "denominador": 311,
      "percentil": 37.5,
      "percentil_grupo": 42.8,
      "n_grupo": 138,
@@ -468,7 +468,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Iniciativas legislativas",
       "url": "https://www.congreso.es/es/opendata/iniciativas",
-      "fecha_dato": "2026-11-28"
+      "fecha_dato": "2026-11-29"
      }
     },
     {
@@ -1142,7 +1142,7 @@
    "intervencion_id": "1577589I",
    "fecha": "2026-08-26",
    "organo": "Diputación Permanente",
-   "tipo_iniciativa": "Comparecencia del Gobierno ante el Pleno.",
+   "tipo_iniciativa": "Funciones de la Diputación Permanente.",
    "cuenta": false,
    "motivo_exclusion": "diputacion_permanente",
    "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-200.CODI.)#(P%C3%A1gina33)",
