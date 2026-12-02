@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-11-30",
+ "fecha_calculo": "2026-12-02",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -187,7 +187,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-29"
+      "fecha_dato": "2026-12-01"
      }
     },
     {
@@ -204,7 +204,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-29"
+      "fecha_dato": "2026-12-01"
      }
     },
     {
@@ -322,16 +322,16 @@
    "estado": "disponible",
    "situacion": "ranking",
    "etapa_gobierno_excluida": false,
-   "desde": "2025-12-01",
+   "desde": "2025-12-03",
    "hasta": "2026-10-06",
-   "dias_activo": 310,
+   "dias_activo": 308,
    "dias_gobierno": 0,
-   "dias_evaluados": 310,
+   "dias_evaluados": 308,
    "grupo": "GP",
    "roles": [],
-   "indice": 59.2,
+   "indice": 59.4,
    "cobertura": 0.8,
-   "posicion": 82,
+   "posicion": 80,
    "total_ranking": 347,
    "dimensiones": [
     {
@@ -340,7 +340,7 @@
     },
     {
      "id": "debates",
-     "puntuacion": 34.1
+     "puntuacion": 34.8
     },
     {
      "id": "iniciativa",
@@ -379,7 +379,7 @@
      "estado": "observado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 310,
+     "denominador": 308,
      "percentil": 8.9,
      "percentil_grupo": 12,
      "n_grupo": 138,
@@ -387,39 +387,39 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-29"
+      "fecha_dato": "2026-12-01"
      }
     },
     {
      "id": "intervenciones_comision",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 3.2258,
+     "valor": 3.2468,
      "numerador": 10,
-     "denominador": 310,
-     "percentil": 59.4,
-     "percentil_grupo": 70.3,
+     "denominador": 308,
+     "percentil": 60.7,
+     "percentil_grupo": 72.1,
      "n_grupo": 138,
      "comparacion": "camara",
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-29"
+      "fecha_dato": "2026-12-01"
      }
     },
     {
      "id": "preguntas_escritas",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 36.4451,
-     "numerador": 112.9799,
-     "denominador": 310,
+     "valor": 36.6169,
+     "numerador": 112.7799,
+     "denominador": 308,
      "percentil": 95,
      "percentil_grupo": 91.7,
      "n_grupo": 138,
      "comparacion": "camara",
      "detalle": {
-      "firmadas": 556,
+      "firmadas": 555,
       "primer_firmante": 209
      },
      "fuente": {
@@ -432,9 +432,9 @@
      "id": "preguntas_orales",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 1.4426,
+     "valor": 1.452,
      "numerador": 4.4722,
-     "denominador": 310,
+     "denominador": 308,
      "percentil": 82,
      "percentil_grupo": 78.6,
      "n_grupo": 138,
@@ -453,9 +453,9 @@
      "id": "solicitudes_informe",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 1.7959,
+     "valor": 1.8076,
      "numerador": 5.5674,
-     "denominador": 310,
+     "denominador": 308,
      "percentil": 90.6,
      "percentil_grupo": 95.3,
      "n_grupo": 138,
@@ -488,7 +488,7 @@
      "estado": "observado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 310,
+     "denominador": 308,
      "percentil": 37.5,
      "percentil_grupo": 42.8,
      "n_grupo": 138,
@@ -1237,7 +1237,7 @@
    "intervencion_id": "1557690I",
    "fecha": "2025-07-21",
    "organo": "Comisión de Economía, Comercio y Transformación Digital",
-   "tipo_iniciativa": "Comparecencia del Gobierno en Comisión (arts. 202 y 203).",
+   "tipo_iniciativa": "Comparecencia del Gobierno en Comisión (art. 44).",
    "cuenta": true,
    "motivo_exclusion": null,
    "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-CO-386.CODI.)#(P%C3%A1gina44)",

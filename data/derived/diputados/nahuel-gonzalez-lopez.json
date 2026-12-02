@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-11-30",
+ "fecha_calculo": "2026-12-02",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -219,7 +219,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-29"
+      "fecha_dato": "2026-12-01"
      }
     },
     {
@@ -236,7 +236,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-29"
+      "fecha_dato": "2026-12-01"
      }
     },
     {
@@ -354,16 +354,16 @@
    "estado": "disponible",
    "situacion": "ranking",
    "etapa_gobierno_excluida": false,
-   "desde": "2025-12-01",
+   "desde": "2025-12-03",
    "hasta": "2026-10-06",
-   "dias_activo": 310,
+   "dias_activo": 308,
    "dias_gobierno": 0,
-   "dias_evaluados": 310,
+   "dias_evaluados": 308,
    "grupo": "GSUMAR",
    "roles": [],
-   "indice": 63.3,
+   "indice": 63.2,
    "cobertura": 0.8,
-   "posicion": 42,
+   "posicion": 44,
    "total_ranking": 347,
    "dimensiones": [
     {
@@ -372,11 +372,11 @@
     },
     {
      "id": "debates",
-     "puntuacion": 90.9
+     "puntuacion": 90.7
     },
     {
      "id": "iniciativa",
-     "puntuacion": 69.7
+     "puntuacion": 69.6
     },
     {
      "id": "resultados",
@@ -409,9 +409,9 @@
      "id": "intervenciones_pleno",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 2.9032,
+     "valor": 2.9221,
      "numerador": 9,
-     "denominador": 310,
+     "denominador": 308,
      "percentil": 82.6,
      "percentil_grupo": 50,
      "n_grupo": 25,
@@ -419,39 +419,39 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-29"
+      "fecha_dato": "2026-12-01"
      }
     },
     {
      "id": "intervenciones_comision",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 17.4194,
-     "numerador": 54,
-     "denominador": 310,
-     "percentil": 99.3,
+     "valor": 16.8831,
+     "numerador": 52,
+     "denominador": 308,
+     "percentil": 98.8,
      "percentil_grupo": 90,
      "n_grupo": 25,
      "comparacion": "camara",
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-11-29"
+      "fecha_dato": "2026-12-01"
      }
     },
     {
      "id": "preguntas_escritas",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 14.4789,
-     "numerador": 44.8845,
-     "denominador": 310,
-     "percentil": 74.2,
+     "valor": 14.2374,
+     "numerador": 43.8512,
+     "denominador": 308,
+     "percentil": 73.9,
      "percentil_grupo": 74,
      "n_grupo": 25,
      "comparacion": "camara",
      "detalle": {
-      "firmadas": 100,
+      "firmadas": 97,
       "primer_firmante": 32
      },
      "fuente": {
@@ -464,9 +464,9 @@
      "id": "preguntas_orales",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 0.3226,
+     "valor": 0.3247,
      "numerador": 1,
-     "denominador": 310,
+     "denominador": 308,
      "percentil": 64,
      "percentil_grupo": 70,
      "n_grupo": 25,
@@ -485,9 +485,9 @@
      "id": "solicitudes_informe",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 0.4301,
+     "valor": 0.4329,
      "numerador": 1.3333,
-     "denominador": 310,
+     "denominador": 308,
      "percentil": 71,
      "percentil_grupo": 62,
      "n_grupo": 25,
@@ -518,9 +518,9 @@
      "id": "leyes_ponente",
      "dimension": "resultados",
      "estado": "observado",
-     "valor": 0.3226,
+     "valor": 0.3247,
      "numerador": 1,
-     "denominador": 310,
+     "denominador": 308,
      "percentil": 83.6,
      "percentil_grupo": 72,
      "n_grupo": 25,
@@ -545,8 +545,8 @@
     }
    ],
    "tiempo_palabra": {
-    "minutos": 401,
-    "intervenciones": 63,
+    "minutos": 383,
+    "intervenciones": 61,
     "sin_hora": 0
    }
   },
