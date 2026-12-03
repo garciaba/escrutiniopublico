@@ -1,7 +1,7 @@
 {
- "ejecutado": "2026-12-02T00:42:27.895Z",
+ "ejecutado": "2026-12-03T17:04:58.203Z",
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-12-02",
+ "fecha_calculo": "2026-12-03",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -9,7 +9,7 @@
   "fin": "2026-10-06",
   "finalizada": true
  },
- "commit": "b499363d1afd9c2853dda23f090a218095bde4f0",
+ "commit": "01c14dec774f19c37d1cc6715a27a744c41f720a",
  "periodos": [
   {
    "id": "legislatura",
@@ -37,7 +37,7 @@
    "nombre": "Último año",
    "estado": "disponible",
    "motivo": null,
-   "desde": "2025-12-03",
+   "desde": "2025-12-04",
    "hasta": "2026-10-06",
    "dias_minimos": 90,
    "poblacion_referencia": 347,
@@ -58,7 +58,7 @@
    "nombre": "Último trimestre",
    "estado": "no_disponible",
    "motivo": "periodo_demasiado_corto",
-   "desde": "2026-09-03",
+   "desde": "2026-09-04",
    "hasta": "2026-10-06",
    "dias_minimos": 46,
    "poblacion_referencia": 0,
@@ -173,9 +173,9 @@
   },
   {
    "id": "intervenciones/IntervencionesCronologicamente",
-   "url": "https://www.congreso.es/webpublica/opendata/intervenciones/IntervencionesCronologicamente__20261201050115.json",
-   "descargado": "2026-12-02",
-   "fecha_fichero": "2026-12-01"
+   "url": "https://www.congreso.es/webpublica/opendata/intervenciones/IntervencionesCronologicamente__20261203050112.json",
+   "descargado": "2026-12-03",
+   "fecha_fichero": "2026-12-03"
   },
   {
    "id": "organos/composicion",
@@ -186,7 +186,7 @@
  ],
  "fechas_dato": {
   "votaciones": "2026-09-30",
-  "intervenciones": "2026-12-01",
+  "intervenciones": "2026-12-03",
   "iniciativas": "2026-11-23",
   "leyes": "2026-11-29"
  },
@@ -197,7 +197,7 @@
   "pertenencias": 3724,
   "votaciones": 2175,
   "votos": 760518,
-  "intervenciones": 26575,
+  "intervenciones": 26610,
   "iniciativas": 54182,
   "firmantes": 288528,
   "ponentes": 688

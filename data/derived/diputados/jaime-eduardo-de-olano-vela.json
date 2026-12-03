@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-12-02",
+ "fecha_calculo": "2026-12-03",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -219,7 +219,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-01"
+      "fecha_dato": "2026-12-03"
      }
     },
     {
@@ -236,7 +236,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-01"
+      "fecha_dato": "2026-12-03"
      }
     },
     {
@@ -354,11 +354,11 @@
    "estado": "disponible",
    "situacion": "ranking",
    "etapa_gobierno_excluida": false,
-   "desde": "2025-12-03",
+   "desde": "2025-12-04",
    "hasta": "2026-10-06",
-   "dias_activo": 308,
+   "dias_activo": 307,
    "dias_gobierno": 0,
-   "dias_evaluados": 308,
+   "dias_evaluados": 307,
    "grupo": "GP",
    "roles": [],
    "indice": 58.4,
@@ -409,9 +409,9 @@
      "id": "intervenciones_pleno",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 0.974,
+     "valor": 0.9772,
      "numerador": 3,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 59.9,
      "percentil_grupo": 76.8,
      "n_grupo": 138,
@@ -419,16 +419,16 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-01"
+      "fecha_dato": "2026-12-03"
      }
     },
     {
      "id": "intervenciones_comision",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 3.2468,
+     "valor": 3.2573,
      "numerador": 10,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 60.7,
      "percentil_grupo": 72.1,
      "n_grupo": 138,
@@ -436,16 +436,16 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-01"
+      "fecha_dato": "2026-12-03"
      }
     },
     {
      "id": "preguntas_escritas",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 45.8767,
+     "valor": 46.0261,
      "numerador": 141.3001,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 97.3,
      "percentil_grupo": 95.3,
      "n_grupo": 138,
@@ -464,9 +464,9 @@
      "id": "preguntas_orales",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 3.7338,
+     "valor": 3.7459,
      "numerador": 11.5,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 95.7,
      "percentil_grupo": 93.1,
      "n_grupo": 138,
@@ -485,9 +485,9 @@
      "id": "solicitudes_informe",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 4.3517,
+     "valor": 4.3658,
      "numerador": 13.4031,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 97.8,
      "percentil_grupo": 99.6,
      "n_grupo": 138,
@@ -520,7 +520,7 @@
      "estado": "observado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 37.5,
      "percentil_grupo": 42.8,
      "n_grupo": 138,
@@ -1076,6 +1076,16 @@
  ],
  "ultimas_intervenciones": [
   {
+   "intervencion_id": "1580230I",
+   "fecha": "2026-11-26",
+   "organo": "Diputación Permanente",
+   "tipo_iniciativa": "Real Decreto-Ley.",
+   "cuenta": false,
+   "motivo_exclusion": "diputacion_permanente",
+   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-215.CODI.)#(P%C3%A1gina28)",
+   "url_video": "https://app.congreso.es/v1/1580230I"
+  },
+  {
    "intervencion_id": "1579192I",
    "fecha": "2026-09-23",
    "organo": "Comisión de Economía, Comercio y Transformación Digital",
@@ -1264,16 +1274,6 @@
    "motivo_exclusion": null,
    "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-CO-529.CODI.)#(P%C3%A1gina17)",
    "url_video": "https://app.congreso.es/v1/1570706I"
-  },
-  {
-   "intervencion_id": "1569704I",
-   "fecha": "2026-03-18",
-   "organo": "Comisión de Interior",
-   "tipo_iniciativa": "Pregunta oral al Gobierno en Comisión.",
-   "cuenta": false,
-   "motivo_exclusion": "pregunta_oral",
-   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-CO-512.CODI.)#(P%C3%A1gina31)",
-   "url_video": "https://app.congreso.es/v1/1569704I"
   }
  ]
 }

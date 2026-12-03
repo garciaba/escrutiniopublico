@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-12-02",
+ "fecha_calculo": "2026-12-03",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -221,7 +221,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-01"
+      "fecha_dato": "2026-12-03"
      }
     },
     {
@@ -238,7 +238,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-01"
+      "fecha_dato": "2026-12-03"
      }
     },
     {
@@ -356,11 +356,11 @@
    "estado": "disponible",
    "situacion": "ranking",
    "etapa_gobierno_excluida": false,
-   "desde": "2025-12-03",
+   "desde": "2025-12-04",
    "hasta": "2026-10-06",
-   "dias_activo": 308,
+   "dias_activo": 307,
    "dias_gobierno": 0,
-   "dias_evaluados": 308,
+   "dias_evaluados": 307,
    "grupo": "GSUMAR",
    "roles": [
     "portavoz"
@@ -413,9 +413,9 @@
      "id": "intervenciones_pleno",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 3.5714,
+     "valor": 3.5831,
      "numerador": 11,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 84.3,
      "percentil_grupo": 62,
      "n_grupo": 25,
@@ -423,16 +423,16 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-01"
+      "fecha_dato": "2026-12-03"
      }
     },
     {
      "id": "intervenciones_comision",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 4.2208,
+     "valor": 4.2345,
      "numerador": 13,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 74.1,
      "percentil_grupo": 16,
      "n_grupo": 25,
@@ -440,16 +440,16 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-01"
+      "fecha_dato": "2026-12-03"
      }
     },
     {
      "id": "preguntas_escritas",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 2.7192,
+     "valor": 2.728,
      "numerador": 8.375,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 43.1,
      "percentil_grupo": 30,
      "n_grupo": 25,
@@ -470,7 +470,7 @@
      "estado": "calculado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 25.2,
      "percentil_grupo": 30,
      "n_grupo": 25,
@@ -489,9 +489,9 @@
      "id": "solicitudes_informe",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 1.93,
+     "valor": 1.9363,
      "numerador": 5.9444,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 91.2,
      "percentil_grupo": 82,
      "n_grupo": 25,
@@ -522,9 +522,9 @@
      "id": "leyes_ponente",
      "dimension": "resultados",
      "estado": "observado",
-     "valor": 0.974,
+     "valor": 0.9772,
      "numerador": 3,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 99,
      "percentil_grupo": 96,
      "n_grupo": 25,

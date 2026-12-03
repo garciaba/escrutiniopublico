@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-12-02",
+ "fecha_calculo": "2026-12-03",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -259,7 +259,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-01"
+      "fecha_dato": "2026-12-03"
      }
     },
     {
@@ -276,7 +276,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-01"
+      "fecha_dato": "2026-12-03"
      }
     },
     {
@@ -394,11 +394,11 @@
    "estado": "disponible",
    "situacion": "ranking",
    "etapa_gobierno_excluida": false,
-   "desde": "2025-12-03",
+   "desde": "2025-12-04",
    "hasta": "2026-10-06",
-   "dias_activo": 308,
+   "dias_activo": 307,
    "dias_gobierno": 0,
-   "dias_evaluados": 308,
+   "dias_evaluados": 307,
    "grupo": "GV (EAJ-PNV)",
    "roles": [],
    "indice": 53.3,
@@ -449,9 +449,9 @@
      "id": "intervenciones_pleno",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 13.961,
+     "valor": 14.0065,
      "numerador": 43,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 98.7,
      "percentil_grupo": 90,
      "n_grupo": 5,
@@ -459,16 +459,16 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-01"
+      "fecha_dato": "2026-12-03"
      }
     },
     {
      "id": "intervenciones_comision",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 10.0649,
+     "valor": 10.0977,
      "numerador": 31,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 90.3,
      "percentil_grupo": 70,
      "n_grupo": 5,
@@ -476,16 +476,16 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-01"
+      "fecha_dato": "2026-12-03"
      }
     },
     {
      "id": "preguntas_escritas",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 0.3247,
+     "valor": 0.3257,
      "numerador": 1,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 30.5,
      "percentil_grupo": 30,
      "n_grupo": 5,
@@ -504,9 +504,9 @@
      "id": "preguntas_orales",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 0.6494,
+     "valor": 0.6515,
      "numerador": 2,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 72.3,
      "percentil_grupo": 30,
      "n_grupo": 5,
@@ -527,7 +527,7 @@
      "estado": "calculado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 19.7,
      "percentil_grupo": 30,
      "n_grupo": 5,
@@ -558,9 +558,9 @@
      "id": "leyes_ponente",
      "dimension": "resultados",
      "estado": "observado",
-     "valor": 0.6494,
+     "valor": 0.6515,
      "numerador": 2,
-     "denominador": 308,
+     "denominador": 307,
      "percentil": 95.2,
      "percentil_grupo": 70,
      "n_grupo": 5,
@@ -1205,6 +1205,56 @@
  ],
  "ultimas_intervenciones": [
   {
+   "intervencion_id": "1580253I",
+   "fecha": "2026-11-26",
+   "organo": "Diputación Permanente",
+   "tipo_iniciativa": "Real Decreto-Ley.",
+   "cuenta": false,
+   "motivo_exclusion": "diputacion_permanente",
+   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-215.CODI.)#(P%C3%A1gina54)",
+   "url_video": "https://app.congreso.es/v1/1580253I"
+  },
+  {
+   "intervencion_id": "1580245I",
+   "fecha": "2026-11-26",
+   "organo": "Diputación Permanente",
+   "tipo_iniciativa": "Real Decreto-Ley.",
+   "cuenta": false,
+   "motivo_exclusion": "diputacion_permanente",
+   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-215.CODI.)#(P%C3%A1gina44)",
+   "url_video": "https://app.congreso.es/v1/1580245I"
+  },
+  {
+   "intervencion_id": "1580235I",
+   "fecha": "2026-11-26",
+   "organo": "Diputación Permanente",
+   "tipo_iniciativa": "Real Decreto-Ley.",
+   "cuenta": false,
+   "motivo_exclusion": "diputacion_permanente",
+   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-215.CODI.)#(P%C3%A1gina34)",
+   "url_video": "https://app.congreso.es/v1/1580235I"
+  },
+  {
+   "intervencion_id": "1580225I",
+   "fecha": "2026-11-26",
+   "organo": "Diputación Permanente",
+   "tipo_iniciativa": "Real Decreto-Ley.",
+   "cuenta": false,
+   "motivo_exclusion": "diputacion_permanente",
+   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-215.CODI.)#(P%C3%A1gina19)",
+   "url_video": "https://app.congreso.es/v1/1580225I"
+  },
+  {
+   "intervencion_id": "1580216I",
+   "fecha": "2026-11-26",
+   "organo": "Diputación Permanente",
+   "tipo_iniciativa": "Real Decreto-Ley.",
+   "cuenta": false,
+   "motivo_exclusion": "diputacion_permanente",
+   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-215.CODI.)#(P%C3%A1gina8)",
+   "url_video": "https://app.congreso.es/v1/1580216I"
+  },
+  {
    "intervencion_id": "1580188I",
    "fecha": "2026-11-18",
    "organo": "Diputación Permanente",
@@ -1353,56 +1403,6 @@
    "motivo_exclusion": null,
    "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-205.CODI.)#(P%C3%A1gina137)",
    "url_video": "https://app.congreso.es/v1/1578512I"
-  },
-  {
-   "intervencion_id": "1578462I",
-   "fecha": "2026-09-16",
-   "organo": "Pleno",
-   "tipo_iniciativa": "Real Decreto-Ley.",
-   "cuenta": true,
-   "motivo_exclusion": null,
-   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-205.CODI.)#(P%C3%A1gina70)",
-   "url_video": "https://app.congreso.es/v1/1578462I"
-  },
-  {
-   "intervencion_id": "1578287I",
-   "fecha": "2026-09-15",
-   "organo": "Pleno",
-   "tipo_iniciativa": "Proposición de ley de Grupos Parlamentarios del Congreso.",
-   "cuenta": true,
-   "motivo_exclusion": null,
-   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-204.CODI.)#(P%C3%A1gina11)",
-   "url_video": "https://app.congreso.es/v1/1578287I"
-  },
-  {
-   "intervencion_id": "1578065I",
-   "fecha": "2026-09-10",
-   "organo": "Pleno",
-   "tipo_iniciativa": "Proposición de ley de Grupos Parlamentarios del Congreso.",
-   "cuenta": true,
-   "motivo_exclusion": null,
-   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-203.CODI.)#(P%C3%A1gina78)",
-   "url_video": "https://app.congreso.es/v1/1578065I"
-  },
-  {
-   "intervencion_id": "1578032I",
-   "fecha": "2026-09-10",
-   "organo": "Pleno",
-   "tipo_iniciativa": "Proposición no de Ley ante el Pleno.",
-   "cuenta": true,
-   "motivo_exclusion": null,
-   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-203.CODI.)#(P%C3%A1gina42)",
-   "url_video": "https://app.congreso.es/v1/1578032I"
-  },
-  {
-   "intervencion_id": "1578027I",
-   "fecha": "2026-09-10",
-   "organo": "Pleno",
-   "tipo_iniciativa": "Proposición no de Ley ante el Pleno.",
-   "cuenta": true,
-   "motivo_exclusion": null,
-   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-203.CODI.)#(P%C3%A1gina37)",
-   "url_video": "https://app.congreso.es/v1/1578027I"
   }
  ]
 }

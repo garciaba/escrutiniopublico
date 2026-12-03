@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-12-02",
+ "fecha_calculo": "2026-12-03",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -110,7 +110,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-01"
+      "fecha_dato": "2026-12-03"
      }
     },
     {
@@ -127,7 +127,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-01"
+      "fecha_dato": "2026-12-03"
      }
     },
     {
@@ -690,6 +690,26 @@
  ],
  "ultimas_intervenciones": [
   {
+   "intervencion_id": "1580250I",
+   "fecha": "2026-11-26",
+   "organo": "Diputación Permanente",
+   "tipo_iniciativa": "Real Decreto-Ley.",
+   "cuenta": false,
+   "motivo_exclusion": "fuera_de_mandato",
+   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-215.CODI.)#(P%C3%A1gina51)",
+   "url_video": "https://app.congreso.es/v1/1580250I"
+  },
+  {
+   "intervencion_id": "1580244I",
+   "fecha": "2026-11-26",
+   "organo": "Diputación Permanente",
+   "tipo_iniciativa": "Real Decreto-Ley.",
+   "cuenta": false,
+   "motivo_exclusion": "fuera_de_mandato",
+   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-215.CODI.)#(P%C3%A1gina42)",
+   "url_video": "https://app.congreso.es/v1/1580244I"
+  },
+  {
    "intervencion_id": "1566109I",
    "fecha": "2025-12-10",
    "organo": "Comisión de Ciencia, Innovación y Universidades",
@@ -868,26 +888,6 @@
    "motivo_exclusion": "fuera_de_mandato",
    "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-30.CODI.)#(P%C3%A1gina30)",
    "url_video": "https://app.congreso.es/v1/1529867I"
-  },
-  {
-   "intervencion_id": "1529865I",
-   "fecha": "2024-03-13",
-   "organo": "Pleno",
-   "tipo_iniciativa": "Pregunta oral en Pleno.",
-   "cuenta": false,
-   "motivo_exclusion": "fuera_de_mandato",
-   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-PL-30.CODI.)#(P%C3%A1gina29)",
-   "url_video": "https://app.congreso.es/v1/1529865I"
-  },
-  {
-   "intervencion_id": "1528058I",
-   "fecha": "2024-01-31",
-   "organo": "Comisión de Ciencia, Innovación y Universidades",
-   "tipo_iniciativa": "Comparecencia del Gobierno en Comisión (art. 44).",
-   "cuenta": false,
-   "motivo_exclusion": "fuera_de_mandato",
-   "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-CO-51.CODI.)#(P%C3%A1gina40)",
-   "url_video": "https://app.congreso.es/v1/1528058I"
   }
  ]
 }
