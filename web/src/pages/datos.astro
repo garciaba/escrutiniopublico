@@ -1,4 +1,5 @@
 ---
+import { project } from '../../../config/project.ts';
 import { scoring } from '../../../config/scoring.ts';
 import { site } from '../../../config/site.ts';
 import Base from '../layouts/Base.astro';
@@ -182,6 +183,14 @@ const jsonLd = {
               meta.metodologia_version
             } de la <a href="/metodologia">metodología</a>.
           </p>
+          {
+            project.actualizacion === 'cerrada' && (
+              <p>
+                La {legislatura.nombre} Legislatura ha terminado y este conjunto de datos está cerrado: ya no se
+                descarga cada día.
+              </p>
+            )
+          }
           <ul>
             {
               fuentes.map((fuente) => (

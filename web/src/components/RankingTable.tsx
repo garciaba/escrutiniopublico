@@ -190,8 +190,8 @@ export interface AppProps {
   data: RankingData;
   /** ISO date and time of the last pipeline run; drives the stale-data warning. */
   ejecutado: string;
-  /** Hours after which the data are flagged as old. */
-  horasAviso: number;
+  /** Hours after which the data are flagged as old; null when the data set is closed (D-041). */
+  horasAviso: number | null;
   /** The legislature is over: the short periods have no data and the note says why. */
   legislaturaFinalizada: boolean;
 }
@@ -211,7 +211,7 @@ export function RankingApp({ data, ejecutado, horasAviso, legislaturaFinalizada 
 
   useEffect(() => {
     setEstado(leerEstado(window.location.search, data));
-    setAntiguo(Date.now() - Date.parse(ejecutado) > horasAviso * 3_600_000);
+    setAntiguo(horasAviso !== null && Date.now() - Date.parse(ejecutado) > horasAviso * 3_600_000);
     setActivo(true);
     const alNavegar = () => setEstado(leerEstado(window.location.search, data));
     window.addEventListener('popstate', alNavegar);
@@ -264,12 +264,14 @@ export function RankingApp({ data, ejecutado, horasAviso, legislaturaFinalizada 
 
   return (
     <div class="ranking-app">
-      <div class="aviso" role="status" hidden={!antiguo}>
-        <span>
-          <strong>Datos sin actualizar.</strong> La última actualización es del {fechaLarga(ejecutado)}, hace más de{' '}
-          {horasAviso} horas.
-        </span>
-      </div>
+      {horasAviso !== null && (
+        <div class="aviso" role="status" hidden={!antiguo}>
+          <span>
+            <strong>Datos sin actualizar.</strong> La última actualización es del {fechaLarga(ejecutado)}, hace más de{' '}
+            {horasAviso} horas.
+          </span>
+        </div>
+      )}
 
       <div class="herramientas" role="search" aria-label="Buscar y filtrar el ranking">
         <div class="barra-buscar">

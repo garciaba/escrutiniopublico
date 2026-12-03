@@ -17,6 +17,23 @@ export const project = {
     fin: '2026-10-06' as string | undefined,
   },
 
+  /**
+   * How the published data are kept (decision D-041).
+   * `diaria`: daily.yml downloads and publishes every day, and the home page warns when
+   * the last run is older than `site.horasDatosAntiguos`.
+   * `cerrada`: the legislature is over and its data set is frozen. Nothing runs on a
+   * schedule (the cron of daily.yml is off; a manual run still works) and the site says
+   * that the data are closed instead of warning that they are old.
+   */
+  actualizacion: 'cerrada' as 'diaria' | 'cerrada',
+
+  /**
+   * The legislature that follows a finished one, for the notice on the home page:
+   * roman numeral and day of its constitutive session (RD 806/2026), yyyy-mm-dd.
+   */
+  siguienteLegislatura: { roman: 'XVI', constitucion: '2026-12-23' } as
+    { roman: string; constitucion: string } | undefined,
+
   baseUrl: 'https://www.congreso.es',
 
   http: {

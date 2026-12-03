@@ -583,3 +583,33 @@ El mensaje del commit de datos lo escribe el mismo script: sesiones nuevas, fila
 `pnpm web:audit` comprueba todo lo anterior en cada compilación: el marcado de las tres páginas, la frase de resumen y las migas en las 412 fichas, que ninguna circunscripción salga invertida, que `/comparar` sea `noindex` y que ninguna fecha del `sitemap` sea posterior al último cálculo.
 
 **Queda del lado del propietario:** dar de alta la web en Google Search Console y en Bing Webmaster Tools (verificación por DNS en Cloudflare), enviar el `sitemap`, activar Crawler Hints y revisar que el control de rastreadores de IA de Cloudflare no bloquee a los buscadores con IA.
+
+## D-041 · La XV queda cerrada hasta que empiece la XVI
+
+**Decidida por el propietario (03/12/2026).** Las elecciones fueron el 29 de noviembre y la XVI Legislatura se constituye el 23 de diciembre de 2026 (RD 806/2026). Hasta entonces la web deja de actualizarse día a día y muestra el balance final de la XV (D-005).
+
+**Por qué no se publican ya los nuevos diputados:**
+
+- Hasta la sesión constitutiva son diputados electos. El Congreso no publica su lista en los datos abiertos, que son la única fuente de la web: el 3 de diciembre siguen sirviendo los 412 diputados de la XV.
+- No hay grupos parlamentarios, que se forman después de la constitución, ni actividad que medir.
+- El índice exige 90 días en activo para entrar en los percentiles: el primer ranking de la XVI no saldrá antes de finales de marzo de 2027.
+
+**Por qué se cierra la XV en lugar de seguir descargándola:**
+
+- Ya casi no cambia. Desde el 27 de noviembre las ejecuciones diarias solo han traído revisiones de registros que ya existían (intervenciones y, un día, iniciativas), sin filas nuevas.
+- Los ficheros de diputados e intervenciones se leen de las páginas de datos abiertos, cuya dirección no lleva el número de legislatura; el resto de las descargas se piden indicando «XV». Cuando el Congreso pase esas páginas a la XVI, la ejecución diaria de la XV fallaría cada día en los controles de sanidad. No se ha observado todavía cómo hace el Congreso ese cambio: es lo que se deduce del código.
+- Con la ejecución parada, el aviso de «datos sin actualizar» saltaría a las 48 horas sin que hubiera nada que actualizar.
+
+**Qué cambia:**
+
+- `config/project.ts` gana `actualizacion` (`'diaria'` o `'cerrada'`) y `siguienteLegislatura` (número y fecha de la sesión constitutiva). Hoy: `'cerrada'` y la XVI, el 23 de diciembre de 2026.
+- `daily.yml` pierde la programación y conserva el lanzamiento manual, por si el Congreso corrige un dato de la XV. El `schedule` queda comentado en el propio fichero.
+- La portada sustituye el aviso de datos antiguos por una nota fija: «Legislatura finalizada. Datos cerrados el… La XVI empieza el 23 de diciembre de 2026 y se seguirá aquí cuando haya actividad que medir.» La frase vale antes y después de esa fecha, porque la web no se vuelve a compilar cada día.
+- El pie de todas las páginas añade «(datos cerrados)» a la fecha de la última actualización y `/datos` lo explica en «Fecha de los datos».
+- `tests/actualizacion.test.ts` falla si `daily.yml` tiene programación con los datos cerrados, o no la tiene con descarga diaria. `pnpm web:check` comprueba que con los datos cerrados no aparece el aviso de datos antiguos ni a los 90 días, y que la nota de cierre sí.
+
+**Queda pendiente, en este orden:**
+
+1. Direcciones propias para la XV antes de publicar nada de la XVI. Muchos diputados repiten y su ficha tendría la misma dirección en las dos legislaturas; los buscadores ya están indexando las de la XV.
+2. El cambio del pipeline a la XVI: legislatura, grupos nuevos, lista de miembros del Gobierno y vuelta a `actualizacion: 'diaria'`.
+3. Mientras la XVI no llegue a los 90 días, publicar la lista de diputados con sus cifras en bruto y sin índice.

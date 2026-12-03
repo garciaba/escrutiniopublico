@@ -47,7 +47,9 @@ pnpm format:check
 
 ## Publicación
 
-- **Cada día a las 05:40 UTC**, `daily.yml` descarga los datos, los valida, calcula las puntuaciones y pasa los controles de sanidad. Después hace commit de `data/` y despliega en Cloudflare Pages.
+- **Los datos están cerrados (D-041).** La XV Legislatura terminó y `config/project.ts` dice `actualizacion: 'cerrada'`: `daily.yml` no tiene programación y la web muestra «Datos cerrados» en lugar del aviso de datos antiguos. La ejecución se puede lanzar a mano desde Actions si el Congreso corrige algo.
+- **Para volver a la descarga diaria** con la XVI: poner `actualizacion: 'diaria'` y restaurar el `schedule` que `daily.yml` conserva comentado, en el mismo cambio. `tests/actualizacion.test.ts` falla mientras los dos no coincidan.
+- **Con descarga diaria**, `daily.yml` descarga los datos a las 05:40 UTC, los valida, calcula las puntuaciones y pasa los controles de sanidad. Después hace commit de `data/` y despliega en Cloudflare Pages.
 - **Ante un fallo** no publica nada y abre la incidencia «Fallo del pipeline diario».
 - **En cada push**, `ci.yml` comprueba el código, los datos y la web, y despliega una previsualización de la rama.
 - **Secretos:** `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID`, en la configuración del repositorio.

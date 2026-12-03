@@ -3,12 +3,19 @@
 # complete, validated data set is published or yesterday's stays. Any failure stops
 # the run before anything is published and opens or updates the issue
 # "Fallo del pipeline diario"; the next successful run closes it.
+#
+# The data set is closed (decision D-041; `actualizacion: 'cerrada'` in
+# config/project.ts): the XV Legislature is over, so nothing runs on a schedule and
+# this workflow only starts by hand. To resume with the next legislature, set
+# `actualizacion: 'diaria'` and restore the schedule below, in the same change
+# (tests/actualizacion.test.ts fails while the two disagree):
+#
+#   schedule:
+#     # 05:40 UTC, after the Congreso regenerates its files (around 05:00 in Madrid).
+#     - cron: '40 5 * * *'
 name: Daily pipeline
 
 on:
-  schedule:
-    # 05:40 UTC, after the Congreso regenerates its files (around 05:00 in Madrid).
-    - cron: '40 5 * * *'
   workflow_dispatch:
     inputs:
       simular_fallo:
