@@ -1,5 +1,6 @@
 ---
 import { groups } from '../../../config/parties.ts';
+import { project } from '../../../config/project.ts';
 import { scoring } from '../../../config/scoring.ts';
 import { site } from '../../../config/site.ts';
 import { Termino } from '../components/parts.tsx';
@@ -17,10 +18,13 @@ const data = compactar(ranking, {
 });
 const periodo = ranking.periodos.find((p) => p.id === estadoInicial(data).periodo);
 const legislatura = ranking.legislatura;
+/** Closed data set (D-041): nothing is updated day by day, so there is no stale-data warning. */
+const cerrada = project.actualizacion === 'cerrada';
+const siguiente = project.siguienteLegislatura;
 const app = {
   data,
   ejecutado: meta.ejecutado,
-  horasAviso: site.horasDatosAntiguos,
+  horasAviso: cerrada ? null : site.horasDatosAntiguos,
   legislaturaFinalizada: legislatura.finalizada,
 };
 const payload = JSON.stringify(app).replace(/</g, '\\u003c');
@@ -63,6 +67,24 @@ const jsonLd = {
         Cuánto vota, interviene, pregunta y legisla cada diputado, en un índice de 0 a 100 hecho con datos oficiales del
         Congreso.
       </p>
+      {
+        cerrada && (
+          <p class="aviso cierre">
+            <span>
+              <strong>Legislatura finalizada.</strong> Datos cerrados el{' '}
+              <time datetime={meta.ejecutado}>{fechaLarga(meta.ejecutado)}</time>.
+              {siguiente && (
+                <>
+                  {' '}
+                  La {siguiente.roman} empieza el{' '}
+                  <time datetime={siguiente.constitucion}>{fechaLarga(siguiente.constitucion)}</time> y se seguirá aquí
+                  cuando haya actividad que medir.
+                </>
+              )}
+            </span>
+          </p>
+        )
+      }
       <details class="plegable">
         <summary>Qué mide el índice</summary>
         <div class="plegable-cuerpo">

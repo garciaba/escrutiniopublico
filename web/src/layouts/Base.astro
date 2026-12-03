@@ -5,6 +5,7 @@
  */
 import '../styles/global.css';
 import { glosario } from '../../../config/glosario.ts';
+import { project } from '../../../config/project.ts';
 import { site } from '../../../config/site.ts';
 import { loadMeta } from '../lib/data.ts';
 import { fechaLarga } from '../lib/format.ts';
@@ -112,7 +113,9 @@ const esActual = (href: string) => (href === '/' ? delRanking(path) : path === h
         <div>
           <p>
             <strong>Fuente: <a href={site.fuente.url} rel="noopener">{site.fuente.nombre}</a></strong>, datos abiertos.
-            Última actualización: <time datetime={meta.ejecutado}>{fechaLarga(meta.ejecutado)}</time>.
+            Última actualización: <time datetime={meta.ejecutado}>{fechaLarga(meta.ejecutado)}</time>{
+              project.actualizacion === 'cerrada' ? ' (datos cerrados)' : ''
+            }.
           </p>
           <p>
             {site.name} es un proyecto independiente. No tiene vinculación con el Congreso de los Diputados ni con
