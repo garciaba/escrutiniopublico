@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-12-03",
+ "fecha_calculo": "2026-12-04",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -264,11 +264,11 @@
    "estado": "disponible",
    "situacion": "gobierno",
    "etapa_gobierno_excluida": false,
-   "desde": "2025-12-04",
+   "desde": "2025-12-05",
    "hasta": "2026-10-06",
-   "dias_activo": 307,
-   "dias_gobierno": 307,
-   "dias_evaluados": 307,
+   "dias_activo": 306,
+   "dias_gobierno": 306,
+   "dias_evaluados": 306,
    "grupo": "GSUMAR",
    "roles": [
     "gobierno"
@@ -284,7 +284,7 @@
     },
     {
      "id": "debates",
-     "puntuacion": 6.3
+     "puntuacion": 6.4
     },
     {
      "id": "iniciativa",
@@ -323,7 +323,7 @@
      "estado": "observado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 307,
+     "denominador": 306,
      "percentil": 8.9,
      "percentil_grupo": 0,
      "n_grupo": 25,
@@ -340,8 +340,8 @@
      "estado": "observado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 307,
-     "percentil": 3.7,
+     "denominador": 306,
+     "percentil": 3.9,
      "percentil_grupo": 0,
      "n_grupo": 25,
      "comparacion": "camara",
@@ -357,7 +357,7 @@
      "estado": "calculado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 307,
+     "denominador": 306,
      "percentil": 7.8,
      "percentil_grupo": 2,
      "n_grupo": 25,
@@ -378,7 +378,7 @@
      "estado": "calculado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 307,
+     "denominador": 306,
      "percentil": 25.2,
      "percentil_grupo": 30,
      "n_grupo": 25,
@@ -399,7 +399,7 @@
      "estado": "calculado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 307,
+     "denominador": 306,
      "percentil": 19.7,
      "percentil_grupo": 6,
      "n_grupo": 25,
@@ -432,7 +432,7 @@
      "estado": "observado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 307,
+     "denominador": 306,
      "percentil": 37.5,
      "percentil_grupo": 30,
      "n_grupo": 25,

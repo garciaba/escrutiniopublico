@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-12-03",
+ "fecha_calculo": "2026-12-04",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -274,14 +274,14 @@
    "estado": "disponible",
    "situacion": "ranking",
    "etapa_gobierno_excluida": false,
-   "desde": "2025-12-04",
+   "desde": "2025-12-05",
    "hasta": "2026-10-06",
    "dias_activo": 265,
    "dias_gobierno": 0,
    "dias_evaluados": 265,
    "grupo": "GP",
    "roles": [],
-   "indice": 33.4,
+   "indice": 33.5,
    "cobertura": 0.8,
    "posicion": 325,
    "total_ranking": 347,
@@ -292,7 +292,7 @@
     },
     {
      "id": "debates",
-     "puntuacion": 27.4
+     "puntuacion": 27.7
     },
     {
      "id": "iniciativa",
@@ -349,8 +349,8 @@
      "valor": 0.7547,
      "numerador": 2,
      "denominador": 265,
-     "percentil": 16.6,
-     "percentil_grupo": 19.2,
+     "percentil": 17.1,
+     "percentil_grupo": 20.7,
      "n_grupo": 138,
      "comparacion": "camara",
      "fuente": {

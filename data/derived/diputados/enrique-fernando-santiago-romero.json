@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-12-03",
+ "fecha_calculo": "2026-12-04",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -354,11 +354,11 @@
    "estado": "disponible",
    "situacion": "ranking",
    "etapa_gobierno_excluida": false,
-   "desde": "2025-12-04",
+   "desde": "2025-12-05",
    "hasta": "2026-10-06",
-   "dias_activo": 307,
+   "dias_activo": 306,
    "dias_gobierno": 0,
-   "dias_evaluados": 307,
+   "dias_evaluados": 306,
    "grupo": "GSUMAR",
    "roles": [],
    "indice": 69.1,
@@ -372,11 +372,11 @@
     },
     {
      "id": "debates",
-     "puntuacion": 89.8
+     "puntuacion": 89.5
     },
     {
      "id": "iniciativa",
-     "puntuacion": 82.3
+     "puntuacion": 82.6
     },
     {
      "id": "resultados",
@@ -409,9 +409,9 @@
      "id": "intervenciones_pleno",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 6.8404,
+     "valor": 6.8627,
      "numerador": 21,
-     "denominador": 307,
+     "denominador": 306,
      "percentil": 92.9,
      "percentil_grupo": 98,
      "n_grupo": 25,
@@ -426,10 +426,10 @@
      "id": "intervenciones_comision",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 7.8176,
-     "numerador": 24,
-     "denominador": 307,
-     "percentil": 86.6,
+     "valor": 7.1895,
+     "numerador": 22,
+     "denominador": 306,
+     "percentil": 86,
      "percentil_grupo": 42,
      "n_grupo": 25,
      "comparacion": "camara",
@@ -443,16 +443,16 @@
      "id": "preguntas_escritas",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 30.0384,
-     "numerador": 92.2179,
-     "denominador": 307,
+     "valor": 29.6464,
+     "numerador": 90.7179,
+     "denominador": 306,
      "percentil": 91.5,
      "percentil_grupo": 94,
      "n_grupo": 25,
      "comparacion": "camara",
      "detalle": {
-      "firmadas": 165,
-      "primer_firmante": 152
+      "firmadas": 163,
+      "primer_firmante": 150
      },
      "fuente": {
       "nombre": "Congreso de los Diputados · Buscador de iniciativas",
@@ -464,10 +464,10 @@
      "id": "preguntas_orales",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 0.6515,
+     "valor": 0.6536,
      "numerador": 2,
-     "denominador": 307,
-     "percentil": 72.3,
+     "denominador": 306,
+     "percentil": 72.8,
      "percentil_grupo": 86,
      "n_grupo": 25,
      "comparacion": "camara",
@@ -485,10 +485,10 @@
      "id": "solicitudes_informe",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 1.0858,
+     "valor": 1.0893,
      "numerador": 3.3333,
-     "denominador": 307,
-     "percentil": 83.1,
+     "denominador": 306,
+     "percentil": 83.4,
      "percentil_grupo": 74,
      "n_grupo": 25,
      "comparacion": "camara",
@@ -518,9 +518,9 @@
      "id": "leyes_ponente",
      "dimension": "resultados",
      "estado": "observado",
-     "valor": 0.9772,
+     "valor": 0.9804,
      "numerador": 3,
-     "denominador": 307,
+     "denominador": 306,
      "percentil": 99,
      "percentil_grupo": 96,
      "n_grupo": 25,
@@ -545,8 +545,8 @@
     }
    ],
    "tiempo_palabra": {
-    "minutos": 267,
-    "intervenciones": 45,
+    "minutos": 243,
+    "intervenciones": 43,
     "sin_hora": 0
    }
   },

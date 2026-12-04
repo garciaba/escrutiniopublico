@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-12-03",
+ "fecha_calculo": "2026-12-04",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -322,16 +322,16 @@
    "estado": "disponible",
    "situacion": "ranking",
    "etapa_gobierno_excluida": false,
-   "desde": "2025-12-04",
+   "desde": "2025-12-05",
    "hasta": "2026-10-06",
-   "dias_activo": 307,
+   "dias_activo": 306,
    "dias_gobierno": 0,
-   "dias_evaluados": 307,
+   "dias_evaluados": 306,
    "grupo": "GP",
    "roles": [],
-   "indice": 55.8,
+   "indice": 55.7,
    "cobertura": 0.8,
-   "posicion": 112,
+   "posicion": 114,
    "total_ranking": 347,
    "dimensiones": [
     {
@@ -340,11 +340,11 @@
     },
     {
      "id": "debates",
-     "puntuacion": 63.3
+     "puntuacion": 63.4
     },
     {
      "id": "iniciativa",
-     "puntuacion": 83.5
+     "puntuacion": 83.1
     },
     {
      "id": "resultados",
@@ -377,9 +377,9 @@
      "id": "intervenciones_pleno",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 1.9544,
+     "valor": 1.9608,
      "numerador": 6,
-     "denominador": 307,
+     "denominador": 306,
      "percentil": 77.1,
      "percentil_grupo": 95.3,
      "n_grupo": 138,
@@ -394,11 +394,11 @@
      "id": "intervenciones_comision",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 2.6059,
+     "valor": 2.6144,
      "numerador": 8,
-     "denominador": 307,
-     "percentil": 49.6,
-     "percentil_grupo": 59.1,
+     "denominador": 306,
+     "percentil": 49.7,
+     "percentil_grupo": 59.4,
      "n_grupo": 138,
      "comparacion": "camara",
      "fuente": {
@@ -411,15 +411,15 @@
      "id": "preguntas_escritas",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 55.649,
-     "numerador": 170.8423,
-     "denominador": 307,
+     "valor": 54.8253,
+     "numerador": 167.7653,
+     "denominador": 306,
      "percentil": 98.1,
      "percentil_grupo": 97.5,
      "n_grupo": 138,
      "comparacion": "camara",
      "detalle": {
-      "firmadas": 815,
+      "firmadas": 775,
       "primer_firmante": 185
      },
      "fuente": {
@@ -432,9 +432,9 @@
      "id": "preguntas_orales",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 0.3257,
+     "valor": 0.3268,
      "numerador": 1,
-     "denominador": 307,
+     "denominador": 306,
      "percentil": 64,
      "percentil_grupo": 53.3,
      "n_grupo": 138,
@@ -453,15 +453,15 @@
      "id": "solicitudes_informe",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 1.5321,
-     "numerador": 4.7037,
-     "denominador": 307,
-     "percentil": 88.3,
-     "percentil_grupo": 92.4,
+     "valor": 1.4114,
+     "numerador": 4.319,
+     "denominador": 306,
+     "percentil": 87.2,
+     "percentil_grupo": 90.9,
      "n_grupo": 138,
      "comparacion": "camara",
      "detalle": {
-      "firmadas": 18,
+      "firmadas": 13,
       "primer_firmante": 4
      },
      "fuente": {
@@ -488,7 +488,7 @@
      "estado": "observado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 307,
+     "denominador": 306,
      "percentil": 37.5,
      "percentil_grupo": 42.8,
      "n_grupo": 138,
