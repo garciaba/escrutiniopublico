@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-12-04",
+ "fecha_calculo": "2026-12-05",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -157,7 +157,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-03"
+      "fecha_dato": "2026-12-05"
      }
     },
     {
@@ -174,7 +174,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-03"
+      "fecha_dato": "2026-12-05"
      }
     },
     {
@@ -292,11 +292,11 @@
    "estado": "disponible",
    "situacion": "ranking",
    "etapa_gobierno_excluida": false,
-   "desde": "2025-12-05",
+   "desde": "2025-12-06",
    "hasta": "2026-10-06",
-   "dias_activo": 306,
+   "dias_activo": 305,
    "dias_gobierno": 0,
-   "dias_evaluados": 306,
+   "dias_evaluados": 305,
    "grupo": "GS",
    "roles": [
     "mesa"
@@ -351,7 +351,7 @@
      "estado": "observado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 306,
+     "denominador": 305,
      "percentil": 8.9,
      "percentil_grupo": 10.6,
      "n_grupo": 118,
@@ -359,7 +359,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-03"
+      "fecha_dato": "2026-12-05"
      }
     },
     {
@@ -368,7 +368,7 @@
      "estado": "observado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 306,
+     "denominador": 305,
      "percentil": 3.9,
      "percentil_grupo": 5.5,
      "n_grupo": 118,
@@ -376,7 +376,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-03"
+      "fecha_dato": "2026-12-05"
      }
     },
     {
@@ -385,7 +385,7 @@
      "estado": "calculado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 306,
+     "denominador": 305,
      "percentil": 7.8,
      "percentil_grupo": 20.3,
      "n_grupo": 118,
@@ -406,7 +406,7 @@
      "estado": "calculado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 306,
+     "denominador": 305,
      "percentil": 25.2,
      "percentil_grupo": 45.3,
      "n_grupo": 118,
@@ -427,7 +427,7 @@
      "estado": "calculado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 306,
+     "denominador": 305,
      "percentil": 19.7,
      "percentil_grupo": 45.3,
      "n_grupo": 118,
@@ -460,7 +460,7 @@
      "estado": "observado",
      "valor": 0,
      "numerador": 0,
-     "denominador": 306,
+     "denominador": 305,
      "percentil": 37.5,
      "percentil_grupo": 40.7,
      "n_grupo": 118,

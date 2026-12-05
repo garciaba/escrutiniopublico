@@ -90,10 +90,10 @@
   "sha256": "543a1f44b2ed1b65b76d1a9a227b1224e6d55fa8933c76532c56fbfb19b9cfba"
  },
  "intervenciones/IntervencionesCronologicamente": {
-  "url": "https://www.congreso.es/webpublica/opendata/intervenciones/IntervencionesCronologicamente__20261203050112.json",
-  "descargado": "2026-12-03",
+  "url": "https://www.congreso.es/webpublica/opendata/intervenciones/IntervencionesCronologicamente__20261205050532.json",
+  "descargado": "2026-12-05",
   "bytes": 56998172,
-  "sha256": "ebf09eb74b57d0c36f24e78536950f96027c8add7da9004b75aa7676b1ed4f4d"
+  "sha256": "9daffa2d23ae0826cb48397faf76c9c6bf1c65686524a6fa8c2407fd0d4a75dd"
  },
  "organos/composicion": {
   "url": "https://www.congreso.es/es/opendata/organos",

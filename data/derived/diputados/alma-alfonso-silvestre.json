@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-12-04",
+ "fecha_calculo": "2026-12-05",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -155,7 +155,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-03"
+      "fecha_dato": "2026-12-05"
      }
     },
     {
@@ -172,7 +172,7 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-03"
+      "fecha_dato": "2026-12-05"
      }
     },
     {
@@ -290,11 +290,11 @@
    "estado": "disponible",
    "situacion": "ranking",
    "etapa_gobierno_excluida": false,
-   "desde": "2025-12-05",
+   "desde": "2025-12-06",
    "hasta": "2026-10-06",
-   "dias_activo": 306,
+   "dias_activo": 305,
    "dias_gobierno": 0,
-   "dias_evaluados": 306,
+   "dias_evaluados": 305,
    "grupo": "GP",
    "roles": [],
    "indice": 63.1,
@@ -345,9 +345,9 @@
      "id": "intervenciones_pleno",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 0.3268,
+     "valor": 0.3279,
      "numerador": 1,
-     "denominador": 306,
+     "denominador": 305,
      "percentil": 27.8,
      "percentil_grupo": 38,
      "n_grupo": 138,
@@ -355,16 +355,16 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-03"
+      "fecha_dato": "2026-12-05"
      }
     },
     {
      "id": "intervenciones_comision",
      "dimension": "debates",
      "estado": "observado",
-     "valor": 1.3072,
+     "valor": 1.3115,
      "numerador": 4,
-     "denominador": 306,
+     "denominador": 305,
      "percentil": 26.1,
      "percentil_grupo": 33,
      "n_grupo": 138,
@@ -372,16 +372,16 @@
      "fuente": {
       "nombre": "Congreso de los Diputados · Intervenciones",
       "url": "https://www.congreso.es/es/opendata/intervenciones",
-      "fecha_dato": "2026-12-03"
+      "fecha_dato": "2026-12-05"
      }
     },
     {
      "id": "preguntas_escritas",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 7.6656,
+     "valor": 7.6907,
      "numerador": 23.4567,
-     "denominador": 306,
+     "denominador": 305,
      "percentil": 59.5,
      "percentil_grupo": 33,
      "n_grupo": 138,
@@ -400,9 +400,9 @@
      "id": "preguntas_orales",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 0.0363,
+     "valor": 0.0364,
      "numerador": 0.1111,
-     "denominador": 306,
+     "denominador": 305,
      "percentil": 50.6,
      "percentil_grupo": 29.3,
      "n_grupo": 138,
@@ -421,9 +421,9 @@
      "id": "solicitudes_informe",
      "dimension": "iniciativa",
      "estado": "calculado",
-     "valor": 0.8263,
+     "valor": 0.829,
      "numerador": 2.5284,
-     "denominador": 306,
+     "denominador": 305,
      "percentil": 80,
      "percentil_grupo": 77.2,
      "n_grupo": 138,
@@ -454,9 +454,9 @@
      "id": "leyes_ponente",
      "dimension": "resultados",
      "estado": "observado",
-     "valor": 0.3268,
+     "valor": 0.3279,
      "numerador": 1,
-     "denominador": 306,
+     "denominador": 305,
      "percentil": 83.6,
      "percentil_grupo": 91.3,
      "n_grupo": 138,
@@ -1074,7 +1074,7 @@
    "intervencion_id": "1562804I",
    "fecha": "2025-11-06",
    "organo": "Comisión de Trabajo, Economía Social, Inclusión, Seguridad Social y Migraciones",
-   "tipo_iniciativa": "Comparecencia del Gobierno en Comisión (art. 44).",
+   "tipo_iniciativa": "Comparecencia del Gobierno en Comisión (arts. 202 y 203).",
    "cuenta": true,
    "motivo_exclusion": null,
    "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-CO-437.CODI.)#(P%C3%A1gina39)",
@@ -1084,7 +1084,7 @@
    "intervencion_id": "1562783I",
    "fecha": "2025-11-06",
    "organo": "Comisión de Trabajo, Economía Social, Inclusión, Seguridad Social y Migraciones",
-   "tipo_iniciativa": "Comparecencia del Gobierno en Comisión (art. 44).",
+   "tipo_iniciativa": "Comparecencia del Gobierno en Comisión (arts. 202 y 203).",
    "cuenta": true,
    "motivo_exclusion": null,
    "url_fuente": "https://www.congreso.es/busqueda-de-intervenciones?p_p_id=intervenciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_intervenciones_mode=mostrarTextoIntegro&_intervenciones_legislatura=XV&_intervenciones_id_texto=(DSCD-15-CO-437.CODI.)#(P%C3%A1gina23)",

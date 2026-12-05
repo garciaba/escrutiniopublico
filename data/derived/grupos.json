@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-12-04",
+ "fecha_calculo": "2026-12-05",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -2332,7 +2332,7 @@
    "nombre": "Último año",
    "estado": "disponible",
    "motivo": null,
-   "desde": "2025-12-05",
+   "desde": "2025-12-06",
    "hasta": "2026-10-06",
    "camara": {
     "id": "camara",
@@ -2341,11 +2341,11 @@
     "diputados": 347,
     "gobierno": 5,
     "periodo_insuficiente": 5,
-    "dias_evaluados": 105458,
+    "dias_evaluados": 105116,
     "indice": {
      "min": 16.5,
      "p25": 41.3,
-     "mediana": 49.7,
+     "mediana": 49.5,
      "p75": 58.5,
      "max": 87.7
     },
@@ -2360,7 +2360,7 @@
      },
      {
       "id": "iniciativa",
-      "mediana": 51.6
+      "mediana": 51.7
      },
      {
       "id": "resultados",
@@ -2383,36 +2383,36 @@
       "id": "intervenciones_pleno",
       "estado": "observado",
       "total": 1971,
-      "denominador": 105458,
-      "valor": 1.869
+      "denominador": 105116,
+      "valor": 1.8751
      },
      {
       "id": "intervenciones_comision",
       "estado": "observado",
       "total": 4015,
-      "denominador": 105458,
-      "valor": 3.8072
+      "denominador": 105116,
+      "valor": 3.8196
      },
      {
       "id": "preguntas_escritas",
       "estado": "calculado",
-      "total": 13673.7616,
-      "denominador": 105458,
-      "valor": 12.9661
+      "total": 13619.7615,
+      "denominador": 105116,
+      "valor": 12.9569
      },
      {
       "id": "preguntas_orales",
       "estado": "calculado",
       "total": 725.9998,
-      "denominador": 105458,
-      "valor": 0.6884
+      "denominador": 105116,
+      "valor": 0.6907
      },
      {
       "id": "solicitudes_informe",
       "estado": "calculado",
-      "total": 694.9236,
-      "denominador": 105458,
-      "valor": 0.659
+      "total": 672.9236,
+      "denominador": 105116,
+      "valor": 0.6402
      },
      {
       "id": "iniciativas_legislativas",
@@ -2425,8 +2425,8 @@
       "id": "leyes_ponente",
       "estado": "observado",
       "total": 120,
-      "denominador": 105458,
-      "valor": 0.1138
+      "denominador": 105116,
+      "valor": 0.1142
      },
      {
       "id": "iniciativas_aprobadas",
@@ -2439,7 +2439,7 @@
     "tiempo_palabra": {
      "minutos": 35176,
      "intervenciones": 6601,
-     "minutos_por_100_dias": 33.36
+     "minutos_por_100_dias": 33.46
     }
    },
    "grupos": [
@@ -2450,12 +2450,12 @@
      "diputados": 138,
      "gobierno": 0,
      "periodo_insuficiente": 2,
-     "dias_evaluados": 41846,
+     "dias_evaluados": 41710,
      "indice": {
       "min": 20.9,
-      "p25": 44.6,
+      "p25": 44.7,
       "mediana": 51.6,
-      "p75": 58.3,
+      "p75": 58.4,
       "max": 72.8
      },
      "dimensiones": [
@@ -2469,7 +2469,7 @@
       },
       {
        "id": "iniciativa",
-       "mediana": 62.6
+       "mediana": 62.7
       },
       {
        "id": "resultados",
@@ -2492,36 +2492,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 267,
-       "denominador": 41846,
-       "valor": 0.6381
+       "denominador": 41710,
+       "valor": 0.6401
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 940,
-       "denominador": 41846,
-       "valor": 2.2463
+       "denominador": 41710,
+       "valor": 2.2537
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
-       "total": 6637.6511,
-       "denominador": 41846,
-       "valor": 15.8621
+       "total": 6595.651,
+       "denominador": 41710,
+       "valor": 15.8131
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 384,
-       "denominador": 41846,
-       "valor": 0.9177
+       "denominador": 41710,
+       "valor": 0.9206
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
-       "total": 216.9238,
-       "denominador": 41846,
-       "valor": 0.5184
+       "total": 215.9238,
+       "denominador": 41710,
+       "valor": 0.5177
       },
       {
        "id": "iniciativas_legislativas",
@@ -2534,8 +2534,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 24,
-       "denominador": 41846,
-       "valor": 0.0574
+       "denominador": 41710,
+       "valor": 0.0575
       },
       {
        "id": "iniciativas_aprobadas",
@@ -2548,7 +2548,7 @@
      "tiempo_palabra": {
       "minutos": 7409,
       "intervenciones": 1561,
-      "minutos_por_100_dias": 17.71
+      "minutos_por_100_dias": 17.76
      }
     },
     {
@@ -2558,12 +2558,12 @@
      "diputados": 118,
      "gobierno": 4,
      "periodo_insuficiente": 1,
-     "dias_evaluados": 35833,
+     "dias_evaluados": 35717,
      "indice": {
       "min": 24.6,
       "p25": 38.3,
       "mediana": 43.5,
-      "p75": 49.9,
+      "p75": 50,
       "max": 66.2
      },
      "dimensiones": [
@@ -2600,36 +2600,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 219,
-       "denominador": 35833,
-       "valor": 0.6112
+       "denominador": 35717,
+       "valor": 0.6132
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 811,
-       "denominador": 35833,
-       "valor": 2.2633
+       "denominador": 35717,
+       "valor": 2.2706
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
        "total": 164.9994,
-       "denominador": 35833,
-       "valor": 0.4605
+       "denominador": 35717,
+       "valor": 0.462
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 46,
-       "denominador": 35833,
-       "valor": 0.1284
+       "denominador": 35717,
+       "valor": 0.1288
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
        "total": 11,
-       "denominador": 35833,
-       "valor": 0.0307
+       "denominador": 35717,
+       "valor": 0.0308
       },
       {
        "id": "iniciativas_legislativas",
@@ -2642,8 +2642,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 24,
-       "denominador": 35833,
-       "valor": 0.067
+       "denominador": 35717,
+       "valor": 0.0672
       },
       {
        "id": "iniciativas_aprobadas",
@@ -2656,7 +2656,7 @@
      "tiempo_palabra": {
       "minutos": 5755,
       "intervenciones": 1056,
-      "minutos_por_100_dias": 16.06
+      "minutos_por_100_dias": 16.11
      }
     },
     {
@@ -2666,11 +2666,11 @@
      "diputados": 32,
      "gobierno": 0,
      "periodo_insuficiente": 0,
-     "dias_evaluados": 9792,
+     "dias_evaluados": 9760,
      "indice": {
       "min": 20.9,
       "p25": 52.1,
-      "mediana": 59.5,
+      "mediana": 59.6,
       "p75": 68.3,
       "max": 87.7
      },
@@ -2708,36 +2708,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 253,
-       "denominador": 9792,
-       "valor": 2.5837
+       "denominador": 9760,
+       "valor": 2.5922
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 807,
-       "denominador": 9792,
-       "valor": 8.2414
+       "denominador": 9760,
+       "valor": 8.2684
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
        "total": 1794.1113,
-       "denominador": 9792,
-       "valor": 18.3222
+       "denominador": 9760,
+       "valor": 18.3823
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 131.9999,
-       "denominador": 9792,
-       "valor": 1.348
+       "denominador": 9760,
+       "valor": 1.3525
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
-       "total": 306.8889,
-       "denominador": 9792,
-       "valor": 3.1341
+       "total": 287.8889,
+       "denominador": 9760,
+       "valor": 2.9497
       },
       {
        "id": "iniciativas_legislativas",
@@ -2750,8 +2750,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 16,
-       "denominador": 9792,
-       "valor": 0.1634
+       "denominador": 9760,
+       "valor": 0.1639
       },
       {
        "id": "iniciativas_aprobadas",
@@ -2764,7 +2764,7 @@
      "tiempo_palabra": {
       "minutos": 6137,
       "intervenciones": 1136,
-      "minutos_por_100_dias": 62.67
+      "minutos_por_100_dias": 62.88
      }
     },
     {
@@ -2774,7 +2774,7 @@
      "diputados": 25,
      "gobierno": 1,
      "periodo_insuficiente": 1,
-     "dias_evaluados": 7583,
+     "dias_evaluados": 7559,
      "indice": {
       "min": 33.3,
       "p25": 44.3,
@@ -2816,36 +2816,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 234,
-       "denominador": 7583,
-       "valor": 3.0858
+       "denominador": 7559,
+       "valor": 3.0956
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 723,
-       "denominador": 7583,
-       "valor": 9.5345
+       "denominador": 7559,
+       "valor": 9.5648
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
-       "total": 734.3332,
-       "denominador": 7583,
-       "valor": 9.6839
+       "total": 730.3332,
+       "denominador": 7559,
+       "valor": 9.6618
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 38.9999,
-       "denominador": 7583,
-       "valor": 0.5143
+       "denominador": 7559,
+       "valor": 0.5159
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
-       "total": 67.4998,
-       "denominador": 7583,
-       "valor": 0.8901
+       "total": 65.4998,
+       "denominador": 7559,
+       "valor": 0.8665
       },
       {
        "id": "iniciativas_legislativas",
@@ -2858,8 +2858,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 16,
-       "denominador": 7583,
-       "valor": 0.211
+       "denominador": 7559,
+       "valor": 0.2117
       },
       {
        "id": "iniciativas_aprobadas",
@@ -2872,7 +2872,7 @@
      "tiempo_palabra": {
       "minutos": 4996,
       "intervenciones": 973,
-      "minutos_por_100_dias": 65.88
+      "minutos_por_100_dias": 66.09
      }
     },
     {
@@ -2882,7 +2882,7 @@
      "diputados": 9,
      "gobierno": 0,
      "periodo_insuficiente": 1,
-     "dias_evaluados": 2754,
+     "dias_evaluados": 2745,
      "indice": {
       "min": 16.5,
       "p25": 46.1,
@@ -2901,7 +2901,7 @@
       },
       {
        "id": "iniciativa",
-       "mediana": 68.1
+       "mediana": 68.3
       },
       {
        "id": "resultados",
@@ -2924,36 +2924,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 405,
-       "denominador": 2754,
-       "valor": 14.7059
+       "denominador": 2745,
+       "valor": 14.7541
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 157,
-       "denominador": 2754,
-       "valor": 5.7008
+       "denominador": 2745,
+       "valor": 5.7195
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
-       "total": 3715,
-       "denominador": 2754,
-       "valor": 134.8947
+       "total": 3707,
+       "denominador": 2745,
+       "valor": 135.0455
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 39,
-       "denominador": 2754,
-       "valor": 1.4161
+       "denominador": 2745,
+       "valor": 1.4208
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
        "total": 54.6111,
-       "denominador": 2754,
-       "valor": 1.983
+       "denominador": 2745,
+       "valor": 1.9895
       },
       {
        "id": "iniciativas_legislativas",
@@ -2966,8 +2966,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 8,
-       "denominador": 2754,
-       "valor": 0.2905
+       "denominador": 2745,
+       "valor": 0.2914
       },
       {
        "id": "iniciativas_aprobadas",
@@ -2980,7 +2980,7 @@
      "tiempo_palabra": {
       "minutos": 2969,
       "intervenciones": 592,
-      "minutos_por_100_dias": 107.81
+      "minutos_por_100_dias": 108.16
      }
     },
     {
@@ -2990,7 +2990,7 @@
      "diputados": 7,
      "gobierno": 0,
      "periodo_insuficiente": 0,
-     "dias_evaluados": 2142,
+     "dias_evaluados": 2135,
      "indice": {
       "min": 29.3,
       "p25": 47.3,
@@ -3009,7 +3009,7 @@
       },
       {
        "id": "iniciativa",
-       "mediana": 71.8
+       "mediana": 71.9
       },
       {
        "id": "resultados",
@@ -3032,36 +3032,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 163,
-       "denominador": 2142,
-       "valor": 7.6097
+       "denominador": 2135,
+       "valor": 7.6347
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 162,
-       "denominador": 2142,
-       "valor": 7.563
+       "denominador": 2135,
+       "valor": 7.5878
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
        "total": 423.9999,
-       "denominador": 2142,
-       "valor": 19.7946
+       "denominador": 2135,
+       "valor": 19.8595
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 19,
-       "denominador": 2142,
-       "valor": 0.887
+       "denominador": 2135,
+       "valor": 0.8899
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
        "total": 14,
-       "denominador": 2142,
-       "valor": 0.6536
+       "denominador": 2135,
+       "valor": 0.6557
       },
       {
        "id": "iniciativas_legislativas",
@@ -3074,8 +3074,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 8,
-       "denominador": 2142,
-       "valor": 0.3735
+       "denominador": 2135,
+       "valor": 0.3747
       },
       {
        "id": "iniciativas_aprobadas",
@@ -3088,7 +3088,7 @@
      "tiempo_palabra": {
       "minutos": 2181,
       "intervenciones": 347,
-      "minutos_por_100_dias": 101.82
+      "minutos_por_100_dias": 102.15
      }
     },
     {
@@ -3098,12 +3098,12 @@
      "diputados": 7,
      "gobierno": 0,
      "periodo_insuficiente": 0,
-     "dias_evaluados": 2142,
+     "dias_evaluados": 2135,
      "indice": {
       "min": 30.4,
       "p25": 59.7,
       "mediana": 62.2,
-      "p75": 63.4,
+      "p75": 63.5,
       "max": 77.1
      },
      "dimensiones": [
@@ -3140,36 +3140,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 176,
-       "denominador": 2142,
-       "valor": 8.2166
+       "denominador": 2135,
+       "valor": 8.2436
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 220,
-       "denominador": 2142,
-       "valor": 10.2708
+       "denominador": 2135,
+       "valor": 10.3044
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
        "total": 141.6667,
-       "denominador": 2142,
-       "valor": 6.6138
+       "denominador": 2135,
+       "valor": 6.6354
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 28,
-       "denominador": 2142,
-       "valor": 1.3072
+       "denominador": 2135,
+       "valor": 1.3115
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
        "total": 5,
-       "denominador": 2142,
-       "valor": 0.2334
+       "denominador": 2135,
+       "valor": 0.2342
       },
       {
        "id": "iniciativas_legislativas",
@@ -3182,8 +3182,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 8,
-       "denominador": 2142,
-       "valor": 0.3735
+       "denominador": 2135,
+       "valor": 0.3747
       },
       {
        "id": "iniciativas_aprobadas",
@@ -3196,7 +3196,7 @@
      "tiempo_palabra": {
       "minutos": 2692,
       "intervenciones": 430,
-      "minutos_por_100_dias": 125.68
+      "minutos_por_100_dias": 126.09
      }
     },
     {
@@ -3206,12 +3206,12 @@
      "diputados": 6,
      "gobierno": 0,
      "periodo_insuficiente": 0,
-     "dias_evaluados": 1836,
+     "dias_evaluados": 1830,
      "indice": {
       "min": 36.5,
       "p25": 47.8,
       "mediana": 57.2,
-      "p75": 63.2,
+      "p75": 63.3,
       "max": 71.8
      },
      "dimensiones": [
@@ -3248,36 +3248,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 103,
-       "denominador": 1836,
-       "valor": 5.61
+       "denominador": 1830,
+       "valor": 5.6284
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 87,
-       "denominador": 1836,
-       "valor": 4.7386
+       "denominador": 1830,
+       "valor": 4.7541
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
        "total": 49,
-       "denominador": 1836,
-       "valor": 2.6688
+       "denominador": 1830,
+       "valor": 2.6776
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 22,
-       "denominador": 1836,
-       "valor": 1.1983
+       "denominador": 1830,
+       "valor": 1.2022
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
        "total": 16,
-       "denominador": 1836,
-       "valor": 0.8715
+       "denominador": 1830,
+       "valor": 0.8743
       },
       {
        "id": "iniciativas_legislativas",
@@ -3290,8 +3290,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 8,
-       "denominador": 1836,
-       "valor": 0.4357
+       "denominador": 1830,
+       "valor": 0.4372
       },
       {
        "id": "iniciativas_aprobadas",
@@ -3304,7 +3304,7 @@
      "tiempo_palabra": {
       "minutos": 1528,
       "intervenciones": 223,
-      "minutos_por_100_dias": 83.22
+      "minutos_por_100_dias": 83.5
      }
     },
     {
@@ -3314,7 +3314,7 @@
      "diputados": 5,
      "gobierno": 0,
      "periodo_insuficiente": 0,
-     "dias_evaluados": 1530,
+     "dias_evaluados": 1525,
      "indice": {
       "min": 33.6,
       "p25": 41.6,
@@ -3356,36 +3356,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 151,
-       "denominador": 1530,
-       "valor": 9.8693
+       "denominador": 1525,
+       "valor": 9.9016
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 108,
-       "denominador": 1530,
-       "valor": 7.0588
+       "denominador": 1525,
+       "valor": 7.082
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
        "total": 13,
-       "denominador": 1530,
-       "valor": 0.8497
+       "denominador": 1525,
+       "valor": 0.8525
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 17,
-       "denominador": 1530,
-       "valor": 1.1111
+       "denominador": 1525,
+       "valor": 1.1148
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
        "total": 3,
-       "denominador": 1530,
-       "valor": 0.1961
+       "denominador": 1525,
+       "valor": 0.1967
       },
       {
        "id": "iniciativas_legislativas",
@@ -3398,8 +3398,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 8,
-       "denominador": 1530,
-       "valor": 0.5229
+       "denominador": 1525,
+       "valor": 0.5246
       },
       {
        "id": "iniciativas_aprobadas",
@@ -3412,7 +3412,7 @@
      "tiempo_palabra": {
       "minutos": 1509,
       "intervenciones": 283,
-      "minutos_por_100_dias": 98.63
+      "minutos_por_100_dias": 98.95
      }
     }
    ],
@@ -3427,12 +3427,12 @@
      "diputados": 138,
      "gobierno": 0,
      "periodo_insuficiente": 2,
-     "dias_evaluados": 41846,
+     "dias_evaluados": 41710,
      "indice": {
       "min": 20.9,
-      "p25": 44.6,
+      "p25": 44.7,
       "mediana": 51.6,
-      "p75": 58.3,
+      "p75": 58.4,
       "max": 72.8
      },
      "dimensiones": [
@@ -3446,7 +3446,7 @@
       },
       {
        "id": "iniciativa",
-       "mediana": 62.6
+       "mediana": 62.7
       },
       {
        "id": "resultados",
@@ -3469,36 +3469,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 267,
-       "denominador": 41846,
-       "valor": 0.6381
+       "denominador": 41710,
+       "valor": 0.6401
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 940,
-       "denominador": 41846,
-       "valor": 2.2463
+       "denominador": 41710,
+       "valor": 2.2537
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
-       "total": 6637.6511,
-       "denominador": 41846,
-       "valor": 15.8621
+       "total": 6595.651,
+       "denominador": 41710,
+       "valor": 15.8131
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 384,
-       "denominador": 41846,
-       "valor": 0.9177
+       "denominador": 41710,
+       "valor": 0.9206
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
-       "total": 216.9238,
-       "denominador": 41846,
-       "valor": 0.5184
+       "total": 215.9238,
+       "denominador": 41710,
+       "valor": 0.5177
       },
       {
        "id": "iniciativas_legislativas",
@@ -3511,8 +3511,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 24,
-       "denominador": 41846,
-       "valor": 0.0574
+       "denominador": 41710,
+       "valor": 0.0575
       },
       {
        "id": "iniciativas_aprobadas",
@@ -3525,7 +3525,7 @@
      "tiempo_palabra": {
       "minutos": 7409,
       "intervenciones": 1561,
-      "minutos_por_100_dias": 17.71
+      "minutos_por_100_dias": 17.76
      }
     },
     {
@@ -3543,12 +3543,12 @@
      "diputados": 118,
      "gobierno": 4,
      "periodo_insuficiente": 2,
-     "dias_evaluados": 35833,
+     "dias_evaluados": 35717,
      "indice": {
       "min": 24.6,
       "p25": 38.3,
       "mediana": 43.5,
-      "p75": 49.9,
+      "p75": 50,
       "max": 66.2
      },
      "dimensiones": [
@@ -3585,36 +3585,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 219,
-       "denominador": 35833,
-       "valor": 0.6112
+       "denominador": 35717,
+       "valor": 0.6132
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 811,
-       "denominador": 35833,
-       "valor": 2.2633
+       "denominador": 35717,
+       "valor": 2.2706
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
        "total": 164.9994,
-       "denominador": 35833,
-       "valor": 0.4605
+       "denominador": 35717,
+       "valor": 0.462
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 46,
-       "denominador": 35833,
-       "valor": 0.1284
+       "denominador": 35717,
+       "valor": 0.1288
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
        "total": 11,
-       "denominador": 35833,
-       "valor": 0.0307
+       "denominador": 35717,
+       "valor": 0.0308
       },
       {
        "id": "iniciativas_legislativas",
@@ -3627,8 +3627,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 24,
-       "denominador": 35833,
-       "valor": 0.067
+       "denominador": 35717,
+       "valor": 0.0672
       },
       {
        "id": "iniciativas_aprobadas",
@@ -3641,7 +3641,7 @@
      "tiempo_palabra": {
       "minutos": 5755,
       "intervenciones": 1056,
-      "minutos_por_100_dias": 16.06
+      "minutos_por_100_dias": 16.11
      }
     },
     {
@@ -3654,7 +3654,7 @@
      "diputados": 33,
      "gobierno": 0,
      "periodo_insuficiente": 0,
-     "dias_evaluados": 10098,
+     "dias_evaluados": 10065,
      "indice": {
       "min": 16.5,
       "p25": 51.1,
@@ -3673,7 +3673,7 @@
       },
       {
        "id": "iniciativa",
-       "mediana": 75.7
+       "mediana": 75.8
       },
       {
        "id": "resultados",
@@ -3696,36 +3696,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 253,
-       "denominador": 10098,
-       "valor": 2.5054
+       "denominador": 10065,
+       "valor": 2.5137
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 807,
-       "denominador": 10098,
-       "valor": 7.9917
+       "denominador": 10065,
+       "valor": 8.0179
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
        "total": 1814.1113,
-       "denominador": 10098,
-       "valor": 17.9651
+       "denominador": 10065,
+       "valor": 18.024
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 131.9999,
-       "denominador": 10098,
-       "valor": 1.3072
+       "denominador": 10065,
+       "valor": 1.3115
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
-       "total": 307,
-       "denominador": 10098,
-       "valor": 3.0402
+       "total": 288,
+       "denominador": 10065,
+       "valor": 2.8614
       },
       {
        "id": "iniciativas_legislativas",
@@ -3738,8 +3738,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 16,
-       "denominador": 10098,
-       "valor": 0.1584
+       "denominador": 10065,
+       "valor": 0.159
       },
       {
        "id": "iniciativas_aprobadas",
@@ -3752,7 +3752,7 @@
      "tiempo_palabra": {
       "minutos": 6137,
       "intervenciones": 1136,
-      "minutos_por_100_dias": 60.77
+      "minutos_por_100_dias": 60.97
      }
     },
     {
@@ -3765,7 +3765,7 @@
      "diputados": 30,
      "gobierno": 1,
      "periodo_insuficiente": 1,
-     "dias_evaluados": 9113,
+     "dias_evaluados": 9084,
      "indice": {
       "min": 33.3,
       "p25": 44.8,
@@ -3807,36 +3807,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 430,
-       "denominador": 9113,
-       "valor": 4.7185
+       "denominador": 9084,
+       "valor": 4.7336
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 809,
-       "denominador": 9113,
-       "valor": 8.8774
+       "denominador": 9084,
+       "valor": 8.9058
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
-       "total": 843.3332,
-       "denominador": 9113,
-       "valor": 9.2542
+       "total": 839.3332,
+       "denominador": 9084,
+       "valor": 9.2397
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 48.9999,
-       "denominador": 9113,
-       "valor": 0.5377
+       "denominador": 9084,
+       "valor": 0.5394
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
-       "total": 92.9998,
-       "denominador": 9113,
-       "valor": 1.0205
+       "total": 90.9998,
+       "denominador": 9084,
+       "valor": 1.0018
       },
       {
        "id": "iniciativas_legislativas",
@@ -3849,8 +3849,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 20,
-       "denominador": 9113,
-       "valor": 0.2195
+       "denominador": 9084,
+       "valor": 0.2202
       },
       {
        "id": "iniciativas_aprobadas",
@@ -3863,7 +3863,7 @@
      "tiempo_palabra": {
       "minutos": 6682,
       "intervenciones": 1271,
-      "minutos_por_100_dias": 73.32
+      "minutos_por_100_dias": 73.56
      }
     },
     {
@@ -3876,12 +3876,12 @@
      "diputados": 7,
      "gobierno": 0,
      "periodo_insuficiente": 0,
-     "dias_evaluados": 2142,
+     "dias_evaluados": 2135,
      "indice": {
       "min": 30.4,
       "p25": 59.7,
       "mediana": 62.2,
-      "p75": 63.4,
+      "p75": 63.5,
       "max": 77.1
      },
      "dimensiones": [
@@ -3918,36 +3918,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 176,
-       "denominador": 2142,
-       "valor": 8.2166
+       "denominador": 2135,
+       "valor": 8.2436
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 220,
-       "denominador": 2142,
-       "valor": 10.2708
+       "denominador": 2135,
+       "valor": 10.3044
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
        "total": 141.6667,
-       "denominador": 2142,
-       "valor": 6.6138
+       "denominador": 2135,
+       "valor": 6.6354
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 28,
-       "denominador": 2142,
-       "valor": 1.3072
+       "denominador": 2135,
+       "valor": 1.3115
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
        "total": 5,
-       "denominador": 2142,
-       "valor": 0.2334
+       "denominador": 2135,
+       "valor": 0.2342
       },
       {
        "id": "iniciativas_legislativas",
@@ -3960,8 +3960,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 8,
-       "denominador": 2142,
-       "valor": 0.3735
+       "denominador": 2135,
+       "valor": 0.3747
       },
       {
        "id": "iniciativas_aprobadas",
@@ -3974,7 +3974,7 @@
      "tiempo_palabra": {
       "minutos": 2692,
       "intervenciones": 430,
-      "minutos_por_100_dias": 125.68
+      "minutos_por_100_dias": 126.09
      }
     },
     {
@@ -3987,7 +3987,7 @@
      "diputados": 7,
      "gobierno": 0,
      "periodo_insuficiente": 0,
-     "dias_evaluados": 2142,
+     "dias_evaluados": 2135,
      "indice": {
       "min": 29.3,
       "p25": 47.3,
@@ -4006,7 +4006,7 @@
       },
       {
        "id": "iniciativa",
-       "mediana": 71.8
+       "mediana": 71.9
       },
       {
        "id": "resultados",
@@ -4029,36 +4029,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 163,
-       "denominador": 2142,
-       "valor": 7.6097
+       "denominador": 2135,
+       "valor": 7.6347
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 162,
-       "denominador": 2142,
-       "valor": 7.563
+       "denominador": 2135,
+       "valor": 7.5878
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
        "total": 423.9999,
-       "denominador": 2142,
-       "valor": 19.7946
+       "denominador": 2135,
+       "valor": 19.8595
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 19,
-       "denominador": 2142,
-       "valor": 0.887
+       "denominador": 2135,
+       "valor": 0.8899
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
        "total": 14,
-       "denominador": 2142,
-       "valor": 0.6536
+       "denominador": 2135,
+       "valor": 0.6557
       },
       {
        "id": "iniciativas_legislativas",
@@ -4071,8 +4071,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 8,
-       "denominador": 2142,
-       "valor": 0.3735
+       "denominador": 2135,
+       "valor": 0.3747
       },
       {
        "id": "iniciativas_aprobadas",
@@ -4085,7 +4085,7 @@
      "tiempo_palabra": {
       "minutos": 2181,
       "intervenciones": 347,
-      "minutos_por_100_dias": 101.82
+      "minutos_por_100_dias": 102.15
      }
     },
     {
@@ -4098,12 +4098,12 @@
      "diputados": 6,
      "gobierno": 0,
      "periodo_insuficiente": 0,
-     "dias_evaluados": 1836,
+     "dias_evaluados": 1830,
      "indice": {
       "min": 36.5,
       "p25": 47.8,
       "mediana": 57.2,
-      "p75": 63.2,
+      "p75": 63.3,
       "max": 71.8
      },
      "dimensiones": [
@@ -4140,36 +4140,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 103,
-       "denominador": 1836,
-       "valor": 5.61
+       "denominador": 1830,
+       "valor": 5.6284
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 87,
-       "denominador": 1836,
-       "valor": 4.7386
+       "denominador": 1830,
+       "valor": 4.7541
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
        "total": 49,
-       "denominador": 1836,
-       "valor": 2.6688
+       "denominador": 1830,
+       "valor": 2.6776
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 22,
-       "denominador": 1836,
-       "valor": 1.1983
+       "denominador": 1830,
+       "valor": 1.2022
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
        "total": 16,
-       "denominador": 1836,
-       "valor": 0.8715
+       "denominador": 1830,
+       "valor": 0.8743
       },
       {
        "id": "iniciativas_legislativas",
@@ -4182,8 +4182,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 8,
-       "denominador": 1836,
-       "valor": 0.4357
+       "denominador": 1830,
+       "valor": 0.4372
       },
       {
        "id": "iniciativas_aprobadas",
@@ -4196,7 +4196,7 @@
      "tiempo_palabra": {
       "minutos": 1528,
       "intervenciones": 223,
-      "minutos_por_100_dias": 83.22
+      "minutos_por_100_dias": 83.5
      }
     },
     {
@@ -4209,7 +4209,7 @@
      "diputados": 5,
      "gobierno": 0,
      "periodo_insuficiente": 0,
-     "dias_evaluados": 1530,
+     "dias_evaluados": 1525,
      "indice": {
       "min": 33.6,
       "p25": 41.6,
@@ -4251,36 +4251,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 151,
-       "denominador": 1530,
-       "valor": 9.8693
+       "denominador": 1525,
+       "valor": 9.9016
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 108,
-       "denominador": 1530,
-       "valor": 7.0588
+       "denominador": 1525,
+       "valor": 7.082
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
        "total": 13,
-       "denominador": 1530,
-       "valor": 0.8497
+       "denominador": 1525,
+       "valor": 0.8525
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 17,
-       "denominador": 1530,
-       "valor": 1.1111
+       "denominador": 1525,
+       "valor": 1.1148
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
        "total": 3,
-       "denominador": 1530,
-       "valor": 0.1961
+       "denominador": 1525,
+       "valor": 0.1967
       },
       {
        "id": "iniciativas_legislativas",
@@ -4293,8 +4293,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 8,
-       "denominador": 1530,
-       "valor": 0.5229
+       "denominador": 1525,
+       "valor": 0.5246
       },
       {
        "id": "iniciativas_aprobadas",
@@ -4307,7 +4307,7 @@
      "tiempo_palabra": {
       "minutos": 1509,
       "intervenciones": 283,
-      "minutos_por_100_dias": 98.63
+      "minutos_por_100_dias": 98.95
      }
     },
     {
@@ -4320,7 +4320,7 @@
      "diputados": 1,
      "gobierno": 0,
      "periodo_insuficiente": 0,
-     "dias_evaluados": 306,
+     "dias_evaluados": 305,
      "indice": {
       "min": 61.4,
       "p25": 61.4,
@@ -4362,36 +4362,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 87,
-       "denominador": 306,
-       "valor": 28.4314
+       "denominador": 305,
+       "valor": 28.5246
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 19,
-       "denominador": 306,
-       "valor": 6.2092
+       "denominador": 305,
+       "valor": 6.2295
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
        "total": 2815,
-       "denominador": 306,
-       "valor": 919.9346
+       "denominador": 305,
+       "valor": 922.9508
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 8,
-       "denominador": 306,
-       "valor": 2.6144
+       "denominador": 305,
+       "valor": 2.623
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
        "total": 11,
-       "denominador": 306,
-       "valor": 3.5948
+       "denominador": 305,
+       "valor": 3.6066
       },
       {
        "id": "iniciativas_legislativas",
@@ -4404,8 +4404,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 1,
-       "denominador": 306,
-       "valor": 0.3268
+       "denominador": 305,
+       "valor": 0.3279
       },
       {
        "id": "iniciativas_aprobadas",
@@ -4418,7 +4418,7 @@
      "tiempo_palabra": {
       "minutos": 518,
       "intervenciones": 110,
-      "minutos_por_100_dias": 169.28
+      "minutos_por_100_dias": 169.84
      }
     },
     {
@@ -4431,7 +4431,7 @@
      "diputados": 1,
      "gobierno": 0,
      "periodo_insuficiente": 0,
-     "dias_evaluados": 306,
+     "dias_evaluados": 305,
      "indice": {
       "min": 69.1,
       "p25": 69.1,
@@ -4473,36 +4473,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 57,
-       "denominador": 306,
-       "valor": 18.6275
+       "denominador": 305,
+       "valor": 18.6885
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 18,
-       "denominador": 306,
-       "valor": 5.8824
+       "denominador": 305,
+       "valor": 5.9016
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
        "total": 78,
-       "denominador": 306,
-       "valor": 25.4902
+       "denominador": 305,
+       "valor": 25.5738
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 2,
-       "denominador": 306,
-       "valor": 0.6536
+       "denominador": 305,
+       "valor": 0.6557
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
        "total": 4,
-       "denominador": 306,
-       "valor": 1.3072
+       "denominador": 305,
+       "valor": 1.3115
       },
       {
        "id": "iniciativas_legislativas",
@@ -4515,8 +4515,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 2,
-       "denominador": 306,
-       "valor": 0.6536
+       "denominador": 305,
+       "valor": 0.6557
       },
       {
        "id": "iniciativas_aprobadas",
@@ -4529,7 +4529,7 @@
      "tiempo_palabra": {
       "minutos": 331,
       "intervenciones": 77,
-      "minutos_por_100_dias": 108.17
+      "minutos_por_100_dias": 108.52
      }
     },
     {
@@ -4542,7 +4542,7 @@
      "diputados": 1,
      "gobierno": 0,
      "periodo_insuficiente": 0,
-     "dias_evaluados": 306,
+     "dias_evaluados": 305,
      "indice": {
       "min": 71,
       "p25": 71,
@@ -4584,36 +4584,36 @@
        "id": "intervenciones_pleno",
        "estado": "observado",
        "total": 65,
-       "denominador": 306,
-       "valor": 21.2418
+       "denominador": 305,
+       "valor": 21.3115
       },
       {
        "id": "intervenciones_comision",
        "estado": "observado",
        "total": 34,
-       "denominador": 306,
-       "valor": 11.1111
+       "denominador": 305,
+       "valor": 11.1475
       },
       {
        "id": "preguntas_escritas",
        "estado": "calculado",
-       "total": 693,
-       "denominador": 306,
-       "valor": 226.4706
+       "total": 685,
+       "denominador": 305,
+       "valor": 224.5902
       },
       {
        "id": "preguntas_orales",
        "estado": "calculado",
        "total": 19,
-       "denominador": 306,
-       "valor": 6.2092
+       "denominador": 305,
+       "valor": 6.2295
       },
       {
        "id": "solicitudes_informe",
        "estado": "calculado",
        "total": 14,
-       "denominador": 306,
-       "valor": 4.5752
+       "denominador": 305,
+       "valor": 4.5902
       },
       {
        "id": "iniciativas_legislativas",
@@ -4626,8 +4626,8 @@
        "id": "leyes_ponente",
        "estado": "observado",
        "total": 1,
-       "denominador": 306,
-       "valor": 0.3268
+       "denominador": 305,
+       "valor": 0.3279
       },
       {
        "id": "iniciativas_aprobadas",
@@ -4640,7 +4640,7 @@
      "tiempo_palabra": {
       "minutos": 434,
       "intervenciones": 107,
-      "minutos_por_100_dias": 141.83
+      "minutos_por_100_dias": 142.3
      }
     }
    ]
@@ -4650,7 +4650,7 @@
    "nombre": "Último trimestre",
    "estado": "no_disponible",
    "motivo": "periodo_demasiado_corto",
-   "desde": "2026-09-05",
+   "desde": "2026-09-06",
    "hasta": "2026-10-06",
    "camara": null,
    "grupos": [],
