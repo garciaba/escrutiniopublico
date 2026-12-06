@@ -3,6 +3,7 @@
  * or touching it, names the nearest deputy and links to the profile. Without this
  * script the ticks keep their tooltips and the figures are in the table below.
  */
+import { radiosEnDireccion } from './radios-url.ts';
 
 const REPOSO = 'Toca una raya para ver al diputado.';
 
@@ -47,5 +48,7 @@ function lectura(figura: HTMLElement): void {
 }
 
 export function boot(): void {
+  radiosEnDireccion('periodo', 'input[name="grupos-periodo"]');
+  radiosEnDireccion('metrica', 'input[name^="grupos-metrica-"]');
   document.querySelectorAll<HTMLElement>('figure.dist').forEach(lectura);
 }

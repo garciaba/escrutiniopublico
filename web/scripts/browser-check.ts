@@ -44,6 +44,7 @@ interface Page {
   waitForSelector(selector: string): Promise<unknown>;
   waitForTimeout(ms: number): Promise<void>;
   focus(selector: string): Promise<void>;
+  hover(selector: string): Promise<void>;
   keyboard: { press(key: string): Promise<void> };
   mouse: { move(x: number, y: number): Promise<void> };
   clock: { setFixedTime(time: Date): Promise<void> };
@@ -596,6 +597,86 @@ for (const [hours, visible] of [
   );
   expectEqual(`closed-data notice ${hours} h after the last run`, closedNotice, frozen);
   await clockContext.close();
+}
+
+// Decision D-042. A link is fetched ahead when the pointer rests on it, also one drawn
+// after the page loaded; the period of a profile and the period and metric of the
+// groups page live in the address; Escape folds the filters; leaving the search box
+// with the keyboard closes its list.
+{
+  const extras = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  const fetched: string[] = [];
+  extras.on('request', (request) => fetched.push(new URL(request.url()).pathname));
+  await extras.goto(`${origin}/`, { waitUntil: 'networkidle' });
+  await extras.waitForSelector('#ranking-q:not([disabled])');
+  await extras.click('.paginas .numero >> text=2');
+  const firstName = '#ranking-tabla tbody tr:first-child .c-nom a';
+  const target = await extras.evaluate<string>(`document.querySelector('${firstName}').getAttribute('href')`);
+  fetched.length = 0;
+  await extras.hover(firstName);
+  await extras.waitForTimeout(500);
+  expectEqual('prefetch: the profile under the pointer is fetched ahead', fetched.includes(target), true);
+
+  await extras.click('.barra-filtros');
+  await extras.focus('#ranking-filtros input');
+  await extras.keyboard.press('Escape');
+  expectEqual(
+    'filters: Escape folds the panel and returns to its button',
+    await extras.evaluate<boolean>(
+      `document.getElementById('ranking-filtros').hidden && document.activeElement.classList.contains('barra-filtros')`,
+    ),
+    true,
+  );
+
+  await extras.goto(`${origin}/grupos?periodo=12m&metrica=3`, { waitUntil: 'networkidle' });
+  const twoPeriods = await extras.evaluate<boolean>(
+    `document.querySelector('input[name="grupos-periodo"][value="12m"]') !== null`,
+  );
+  if (twoPeriods) {
+    expectEqual(
+      'groups: period and metric come from the address',
+      await extras.evaluate<string>(
+        `[...document.querySelectorAll('input[type=radio]:checked')].map((radio) => radio.value).join(' ')`,
+      ),
+      '12m 3 3',
+    );
+    await extras.click('.metricas-vista label:visible >> nth=0');
+    expectEqual(
+      'groups: the default metric leaves the address',
+      await extras.evaluate<string>(`location.search`),
+      '?periodo=12m',
+    );
+  }
+
+  await extras.fill('#buscador-q', 'garcia');
+  await extras.waitForSelector('#buscador-lista:not([hidden])');
+  await extras.keyboard.press('Shift+Tab');
+  expectEqual(
+    'search: leaving with the keyboard closes the suggestions',
+    await extras.evaluate<boolean>(`document.getElementById('buscador-lista').hidden`),
+    true,
+  );
+
+  await extras.goto(`${origin}/diputados/ada-santana-aguilera?periodo=12m#votaciones`, { waitUntil: 'networkidle' });
+  const has12m = await extras.evaluate<boolean>(
+    `document.querySelector('input[name="ficha-periodo"][value="12m"]') !== null`,
+  );
+  if (has12m) {
+    expectEqual(
+      'profile: the period comes from the address and the tab is kept',
+      await extras.evaluate<string>(
+        `document.querySelector('input[name="ficha-periodo"]:checked').value + ' ' + document.querySelector('.pestanas [aria-selected=true]').hash`,
+      ),
+      '12m #votaciones',
+    );
+    await extras.click('.selector-periodo label >> nth=0');
+    expectEqual(
+      'profile: the default period leaves the address, the tab stays',
+      await extras.evaluate<string>(`location.search + location.hash`),
+      '#votaciones',
+    );
+  }
+  await extras.close();
 }
 
 // Privacy and security.

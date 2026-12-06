@@ -3,6 +3,7 @@
  * tabs and the monthly charts say which month is under the pointer. Without this
  * script the page is the same content, one section after another.
  */
+import { radiosEnDireccion } from './radios-url.ts';
 import { descodificarSerie, lecturaMensual, mesSiguiente, type UnidadMensual } from '../lib/ficha.ts';
 
 function pestanas(): void {
@@ -41,7 +42,7 @@ function pestanas(): void {
     );
   const anotar = (indice: number): void => {
     // The first tab is the page itself: no fragment, so the address stays clean.
-    const destino = indice === 0 ? window.location.pathname + window.location.search : (enlaces[indice]?.hash ?? '');
+    const destino = `${window.location.pathname}${window.location.search}${indice === 0 ? '' : (enlaces[indice]?.hash ?? '')}`;
     window.history.replaceState(null, '', destino);
   };
 
@@ -120,6 +121,7 @@ function graficas(): void {
 }
 
 export function boot(): void {
+  radiosEnDireccion('periodo', 'input[name="ficha-periodo"]');
   pestanas();
   graficas();
 }
