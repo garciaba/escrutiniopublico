@@ -35,7 +35,8 @@ Solo de fuentes oficiales y públicas:
 
 Cómo se tratan:
 
-- **Los datos del Congreso se actualizan cada día** de forma automática. Si un día la descarga falla o los datos no superan las comprobaciones, la web conserva los del día anterior.
+- **Los datos del Congreso se descargan cada día** de forma automática mientras la legislatura está en marcha. Si un día la descarga falla o los datos no superan las comprobaciones, la web conserva los del día anterior.
+- **La XV Legislatura está cerrada.** Terminó el 6 de octubre de 2026 y sus datos están cerrados desde diciembre: ya no se descargan cada día. La descarga diaria volverá con la XVI, que se constituye el 23 de diciembre de 2026.
 - **No se corrige ninguna cifra a mano.** Solo dos listas pasan por una revisión humana, y las dos son públicas: las equivalencias entre las distintas formas en que los ficheros oficiales escriben un mismo nombre, y las fechas de los miembros del Gobierno, cada una con el real decreto que la respalda. Están en [`config/overrides.ts`](config/overrides.ts) y en [Cambios](https://escrutiniopublico.es/cambios).
 - **Un dato que no existe no cuenta como cero.** Se muestra como «no disponible» y queda fuera del cálculo.
 - **No se usan** las declaraciones de bienes e intereses ni las fotografías oficiales de los diputados, ni ninguna fuente que no sea oficial.

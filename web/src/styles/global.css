@@ -582,6 +582,12 @@ main {
   font-size: 1.05rem;
 }
 
+/* Closed data set (D-041): says once that the figures are final and what comes next. */
+.portada .cierre {
+  max-width: 44rem;
+  margin-top: 1rem;
+}
+
 .titular.pequeno {
   font-size: clamp(1.6rem, 4vw, 2.25rem);
 }

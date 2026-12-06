@@ -19,6 +19,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
 
+import { project } from '../../config/project.ts';
 import { site } from '../../config/site.ts';
 import { serve } from './serve.ts';
 
@@ -570,21 +571,30 @@ if (!named.href.startsWith('/diputados/'))
 expectEqual('groups: one tick is highlighted', named.lit, 1);
 
 // Stale-data warning (specification, section 6): the browser compares the date of the
-// last run with its own clock and warns after the configured number of hours.
+// last run with its own clock and warns after the configured number of hours. A closed
+// data set (D-041) never warns: it says once, on the page itself, that it is closed.
 const { ejecutado } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'derived', 'meta.json'), 'utf-8')) as {
   ejecutado: string;
 };
+const frozen = project.actualizacion === 'cerrada';
 for (const [hours, visible] of [
   [1, false],
-  [site.horasDatosAntiguos + 1, true],
+  [site.horasDatosAntiguos + 1, !frozen],
+  [24 * 90, !frozen],
 ] as const) {
   const clockContext = await browser.newContext({ viewport: VIEWPORTS[0] });
   const clockPage = await clockContext.newPage();
   await clockPage.clock.setFixedTime(new Date(Date.parse(ejecutado) + hours * 3_600_000));
   await clockPage.goto(`${origin}/`, { waitUntil: 'networkidle' });
   await clockPage.waitForSelector('#ranking-q:not([disabled])');
-  const shown = await clockPage.evaluate<boolean>(`!document.querySelector('.ranking-app > .aviso').hidden`);
+  const shown = await clockPage.evaluate<boolean>(
+    `(() => { const aviso = document.querySelector('.ranking-app > .aviso'); return aviso !== null && !aviso.hidden; })()`,
+  );
   expectEqual(`stale-data warning ${hours} h after the last run`, shown, visible);
+  const closedNotice = await clockPage.evaluate<boolean>(
+    `document.querySelector('.portada .cierre')?.checkVisibility() ?? false`,
+  );
+  expectEqual(`closed-data notice ${hours} h after the last run`, closedNotice, frozen);
   await clockContext.close();
 }
 
