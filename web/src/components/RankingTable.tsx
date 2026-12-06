@@ -206,6 +206,7 @@ export function RankingApp({ data, ejecutado, horasAviso, legislaturaFinalizada 
   const [abiertas, setAbiertas] = useState<readonly string[]>([]);
   const [comparar, setComparar] = useState<readonly string[]>([]);
   const lista = useRef<HTMLDivElement>(null);
+  const botonFiltros = useRef<HTMLButtonElement>(null);
   /** Set by the pager: the next render brings the top of the list back into view. */
   const subir = useRef(false);
 
@@ -311,6 +312,7 @@ export function RankingApp({ data, ejecutado, horasAviso, legislaturaFinalizada 
         <button
           type="button"
           class="boton barra-filtros"
+          ref={botonFiltros}
           aria-expanded={panel}
           aria-controls="ranking-filtros"
           disabled={!activo}
@@ -329,7 +331,17 @@ export function RankingApp({ data, ejecutado, horasAviso, legislaturaFinalizada 
         </button>
       </div>
 
-      <div id="ranking-filtros" class="filtros tarjeta" hidden={!panel}>
+      <div
+        id="ranking-filtros"
+        class="filtros tarjeta"
+        hidden={!panel}
+        onKeyDown={(event) => {
+          // Escape folds the panel and goes back to the button that opened it.
+          if (event.key !== 'Escape') return;
+          setPanel(false);
+          botonFiltros.current?.focus();
+        }}
+      >
         <fieldset class="segmento" disabled={!activo}>
           <legend>Periodo</legend>
           <div class="segmento-opciones">

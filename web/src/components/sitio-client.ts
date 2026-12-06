@@ -3,7 +3,9 @@
  *
  *   - the search box of the header, which replaces the link to the complete list and
  *     fetches its index of deputies the first time it is used;
- *   - folded sections: a link to something inside one opens it.
+ *   - folded sections: a link to something inside one opens it;
+ *   - the page behind a link is fetched ahead when the pointer rests on it, a finger
+ *     touches it or the keyboard reaches it, so that opening it is immediate.
  *
  * Without it, the header keeps the link to the list and the sections open by hand.
  */
@@ -110,6 +112,11 @@ function buscador(): void {
   document.addEventListener('click', (event) => {
     if (event.target instanceof Node && !hueco.contains(event.target)) cerrar();
   });
+  // Leaving with the keyboard closes the list. A click reports no next element in some
+  // browsers, and closing then would take the suggestion away before it is followed.
+  hueco.addEventListener('focusout', (event) => {
+    if (event.relatedTarget instanceof Node && !hueco.contains(event.relatedTarget)) cerrar();
+  });
 }
 
 /** A link to a folded section, or to something inside one, opens it. */
@@ -123,8 +130,44 @@ function abrirDestino(): void {
   destino.scrollIntoView();
 }
 
+/** How long the pointer rests on a link before its page is fetched, in ms. */
+const REPOSO_PRECARGA = 80;
+
+/** Fetches ahead the pages of the site a visitor is about to open. Never with data saving on. */
+function precargar(): void {
+  const conexion = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+  if (conexion?.saveData || !document.createElement('link').relList.supports('prefetch')) return;
+  const pedidas = new Set([window.location.pathname + window.location.search]);
+  let espera: number | undefined;
+
+  const enlaceDe = (event: Event): HTMLAnchorElement | null =>
+    event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[href]') : null;
+  const pedir = (enlace: HTMLAnchorElement | null): void => {
+    if (!enlace || enlace.origin !== window.location.origin || enlace.target || enlace.hasAttribute('download')) return;
+    // Pages only: data files have an extension.
+    if (/\.[a-z0-9]+$/i.test(enlace.pathname)) return;
+    const destino = enlace.pathname + enlace.search;
+    if (pedidas.has(destino)) return;
+    pedidas.add(destino);
+    const pista = document.createElement('link');
+    pista.rel = 'prefetch';
+    pista.href = destino;
+    document.head.append(pista);
+  };
+
+  document.addEventListener('pointerover', (event) => {
+    if (event.pointerType !== 'mouse') return;
+    const enlace = enlaceDe(event);
+    window.clearTimeout(espera);
+    if (enlace) espera = window.setTimeout(() => pedir(enlace), REPOSO_PRECARGA);
+  });
+  document.addEventListener('touchstart', (event) => pedir(enlaceDe(event)), { passive: true });
+  document.addEventListener('focusin', (event) => pedir(enlaceDe(event)));
+}
+
 export function boot(): void {
   buscador();
+  precargar();
   abrirDestino();
   window.addEventListener('hashchange', abrirDestino);
 }

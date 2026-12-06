@@ -613,3 +613,13 @@ El mensaje del commit de datos lo escribe el mismo script: sesiones nuevas, fila
 1. Direcciones propias para la XV antes de publicar nada de la XVI. Muchos diputados repiten y su ficha tendría la misma dirección en las dos legislaturas; los buscadores ya están indexando las de la XV.
 2. El cambio del pipeline a la XVI: legislatura, grupos nuevos, lista de miembros del Gobierno y vuelta a `actualizacion: 'diaria'`.
 3. Mientras la XVI no llegue a los 90 días, publicar la lista de diputados con sus cifras en bruto y sin índice.
+
+## D-042 · Precarga de enlaces, más estado en la dirección y teclado
+
+**Pedida por el propietario (06/12/2026)** tras repasar una lista de patrones de interfaz. De doce, tres mejoraban algo; el resto ya estaba hecho o no aplica a una web estática, sin servidor al que escribir ni peticiones en vuelo.
+
+- **Precarga.** La página de un enlace interno se pide por adelantado cuando el puntero se detiene 80 ms sobre él, cuando un dedo lo toca o cuando el teclado llega a él (`sitio-client.ts`). Es un `<link rel="prefetch">`, que la política de seguridad permite. Cada página se pide una vez, nunca los ficheros de datos y nunca con el ahorro de datos activado. Vale también para los enlaces que el ranking dibuja después de cargar.
+- **Estado en la dirección.** El periodo de una ficha (`?periodo=12m`) y el periodo y la métrica de `/grupos` (`?periodo=12m&metrica=3`) se pueden enlazar y sobreviven a recargar. La vista por defecto no añade nada a la dirección y la URL canónica no cambia. Los selectores siguen funcionando solo con CSS; el script (`radios-url.ts`) únicamente los anota y los restaura.
+- **Teclado.** Escape pliega el panel de filtros y devuelve el foco a su botón. Salir del buscador de la cabecera con el tabulador cierra las sugerencias, que antes se quedaban abiertas.
+
+Ya estaban: el estado derivado del ranking, la URL del ranking, del comparador y de las pestañas, el JavaScript repartido y cargado en reposo, la petición única del índice del buscador y el control del desplazamiento de la maquetación en Lighthouse. `pnpm web:check` comprueba lo nuevo en el navegador.
