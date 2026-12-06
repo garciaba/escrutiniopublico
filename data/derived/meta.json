@@ -1,7 +1,7 @@
 {
- "ejecutado": "2026-12-05T15:04:52.248Z",
+ "ejecutado": "2026-12-06T15:02:55.027Z",
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-12-05",
+ "fecha_calculo": "2026-12-06",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -9,7 +9,7 @@
   "fin": "2026-10-06",
   "finalizada": true
  },
- "commit": "7c538636e6e0f0d574375e1137b1eb97ae0d5548",
+ "commit": "176c1316f1501fe320e4df29b2f858eb66574cb4",
  "periodos": [
   {
    "id": "legislatura",
@@ -37,7 +37,7 @@
    "nombre": "Último año",
    "estado": "disponible",
    "motivo": null,
-   "desde": "2025-12-06",
+   "desde": "2025-12-07",
    "hasta": "2026-10-06",
    "dias_minimos": 90,
    "poblacion_referencia": 347,
@@ -58,7 +58,7 @@
    "nombre": "Último trimestre",
    "estado": "no_disponible",
    "motivo": "periodo_demasiado_corto",
-   "desde": "2026-09-06",
+   "desde": "2026-09-07",
    "hasta": "2026-10-06",
    "dias_minimos": 46,
    "poblacion_referencia": 0,

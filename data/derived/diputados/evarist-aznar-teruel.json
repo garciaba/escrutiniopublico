@@ -1,6 +1,6 @@
 {
  "metodologia_version": "1.2.0",
- "fecha_calculo": "2026-12-05",
+ "fecha_calculo": "2026-12-06",
  "legislatura": {
   "numero": 15,
   "nombre": "XV",
@@ -274,7 +274,7 @@
    "estado": "disponible",
    "situacion": "ranking",
    "etapa_gobierno_excluida": false,
-   "desde": "2025-12-06",
+   "desde": "2025-12-07",
    "hasta": "2026-10-06",
    "dias_activo": 265,
    "dias_gobierno": 0,
@@ -296,7 +296,7 @@
     },
     {
      "id": "iniciativa",
-     "puntuacion": 38.3
+     "puntuacion": 38.2
     },
     {
      "id": "resultados",
@@ -366,7 +366,7 @@
      "valor": 2.7526,
      "numerador": 7.2943,
      "denominador": 265,
-     "percentil": 43.4,
+     "percentil": 43.1,
      "percentil_grupo": 8.3,
      "n_grupo": 138,
      "comparacion": "camara",
